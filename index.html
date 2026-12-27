@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Letreros en Los Mochis: neón, acrílico y cajas de luz | Punto de Diseño</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Letreros de neón LED, acrílico, letras 3D, cajas de luz y canvas en Los Mochis, Sinaloa. Escribe tu texto, elige letra, color e icono, pruébalo en una foto de tu pared y gíralo en 3D antes de pedirlo.">
+<meta property="og:type" content="website"><meta property="og:title" content="Mira tu nombre en neón | Punto de Diseño"><meta property="og:description" content="Letreros en Los Mochis. Escribe tu texto y pruébalo en tu propia pared."><meta property="og:image" content="https://alexismeraz-dev.github.io/punto-de-diseno/compartir.jpg"><meta property="og:url" content="https://alexismeraz-dev.github.io/punto-de-diseno/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0d0c0b">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+
+@font-face{font-family:Figtree;src:url(figtree.ttf);font-weight:300 900}
+:root{color-scheme:dark;--az:#1b1816;--no:#0d0c0b;--bg:#0a0908;--p:#1b1816;--ink:#faf7f1;--dim:#c4beb5;--hot:#ffc56b;--ln:#5a534b;--cr:#f5f3ef;--tx:#161412}
+html{scroll-behavior:smooth}*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--no);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%}a{color:inherit}
+.in{max-width:1240px;margin:auto;padding-inline:24px}
+h1,h2,h3{line-height:1.05;margin:0;font-weight:800;text-wrap:balance}h1{font-size:clamp(36px,5.2vw,64px)}h2{font-size:clamp(32px,4vw,48px)}h3{font-size:21px;line-height:1.2}
+header{background:var(--no)}
+header .in{display:flex;align-items:center;gap:4px 26px;padding-block:14px}
+header a{text-decoration:none;font-weight:600;min-height:44px;display:flex;align-items:center}header a:hover{text-decoration:underline}
+.lo{gap:10px;font-size:20px;font-weight:800;margin-right:auto}.lo svg{height:46px;width:auto;fill:var(--ink);display:block}
+#po{position:relative;height:min(62vh,56.25vw);min-height:400px}#po img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0}
+#lu{animation:luz 1.7s .5s both}#lu.no{animation:none;opacity:0}@keyframes luz{0%,8%,14%,30%,36%{opacity:0}4%,11%,20%,28%,33%{opacity:.85}38%{opacity:.4}46%,100%{opacity:1}}
+#sw{position:absolute;right:max(24px,calc(50vw - 596px));bottom:18px;min-height:44px;background:#0d0c0bd9;color:var(--ink);border:1px solid #8a8278}
+#hf{padding:0;background:none;display:block}#hf label{display:block;font-size:19px;margin-bottom:12px}#hf div{display:flex;gap:10px}#ht{flex:1;min-height:54px;border-radius:8px;border:2px solid #8a8278;background:var(--no);color:var(--ink);font:600 19px Figtree,sans-serif;padding:8px 16px}#ht::placeholder{color:#a39c92}#ht:focus-visible{outline:3px solid #fff}#hf button{min-height:54px}
+.ac{display:flex;gap:8px;margin-left:auto;flex-wrap:wrap}.ac button,#dc,#dl{background:none;color:var(--ink);border:1px solid var(--ln);min-height:44px;padding:8px 14px}.ac button[aria-pressed=true]#b3{background:var(--ink);color:var(--no)}
+#v3{width:100%;aspect-ratio:4/3;cursor:grab;touch-action:pan-y}#v3 canvas{width:100%;height:100%}#v3[hidden],#c[hidden]{display:none}#c.fo{touch-action:none;cursor:move}
+#foto{position:absolute;width:1px;height:1px;opacity:0}.fo.b{width:100%;cursor:pointer;margin-bottom:10px;border-color:var(--hot)}#foto:focus-visible+div,.fo.b:has(+#foto:focus-visible){outline:3px solid #fff}#fx{margin-bottom:12px}#pm{width:100%;accent-color:var(--hot);height:44px;margin:0}
+#k{background:none;color:var(--ink);border:2px solid currentColor}
+.lo{flex:none}#productos{background:var(--cr);color:var(--tx);padding-bottom:76px}#productos .ti p,#tm{color:#5c564e}#tm{margin:36px 0 0;font-size:18px}#pf{margin:0 0 30px;max-width:460px}#pf label{display:block;font-weight:700;margin-bottom:8px}#pt{width:100%;min-height:54px;font:600 20px Figtree,sans-serif;padding:8px 16px;border:2px solid var(--tx);border-radius:8px;background:#fff;color:var(--tx)}#pt:focus-visible{outline:3px solid #b36b00}
+#pl{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:34px 20px}#pl li{grid-column:span 3}#pl li:nth-child(-n+2){grid-column:span 6}#pl h3{margin-top:14px}#pl p{margin:4px 0 0;font-size:16px;color:#5c564e}#pl a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--tx)}
+.mu{height:230px;border-radius:6px;overflow:hidden;display:grid;place-items:center;background:linear-gradient(160deg,#d9d3c9,#b8b0a3)}#pl li:nth-child(-n+2) .mu{height:340px}.mu canvas{width:100%;height:100%;object-fit:contain}
+.pz{position:relative;width:78%;height:58%;display:grid;place-items:center;border-radius:6px}.nm{font-weight:800;line-height:1.02;letter-spacing:-.01em;white-space:pre;text-align:center;font-size:30px}
+.neon .mu{background:radial-gradient(#37302a,#0e0c0b)}.halo .mu{background:radial-gradient(ellipse at 50% 50%,#6a5c4c,#1d1916 75%)}.halo .pz,.l3d .pz{width:88%;height:80%}.halo .nm{color:#171310;text-shadow:0 0 .06em #fff,0 0 .2em #fff0d2,0 0 .45em #ffd28a,0 0 1em #ffab45}
+.l3d .mu{background:linear-gradient(150deg,#e9e4da,#c5bcab)}.l3d .nm{color:#1d1b19;text-shadow:.012em .012em #a89f93,.024em .024em #a0978b,.036em .036em #978e82,.048em .048em #8d8479,.06em .06em #837a6f,.16em .2em .16em #0007}
+.caja .mu{background:linear-gradient(#3a3531,#161311)}.caja .pz{background:radial-gradient(#fff,#fff3d6);border:7px solid #0c0b0a;color:#161412;box-shadow:0 0 50px #ffeab299,0 12px 20px #0008}
+.prem .pz{background:linear-gradient(125deg,#141312 40%,#3b3835 50%,#141312 60%);color:#fff;box-shadow:8px 12px 18px #0006}.prem .nm{text-shadow:1px 2px 2px #0009}.prem .pz::before,.tran .pz::before{content:"";position:absolute;inset:7px;background:radial-gradient(circle at 5px 5px,#f2f2f2 3px,#777 4px,#0000 5px) 0 0/calc(100% - 10px) calc(100% - 10px)}
+.delu .pz{background:#5b2333;box-shadow:8px 12px 18px #0006}.delu .pz::before{content:"";position:absolute;inset:11px;border-radius:4px;background:linear-gradient(125deg,#fffaf0,#efe6d3);box-shadow:3px 5px 7px #0008}.delu .nm{position:relative;color:#5b2333;text-shadow:.03em .05em .06em #0006}
+.tran .pz{background:linear-gradient(125deg,#ffffff70,#ffffff26 45%,#ffffff80 52%,#ffffff26 62%);border:1.5px solid #ffffffd0;box-shadow:16px 20px 22px #0003}.tran .nm{color:#1b1b1f;text-shadow:12px 14px 7px #0003}
+.juni .pz{background:#fff;color:#161412;box-shadow:2px 3px 5px #0004}
+.canv .pz{border-radius:1px;color:#faf7f1;background:repeating-linear-gradient(0deg,#ffffff12 0 1px,#0000 1px 3px),repeating-linear-gradient(90deg,#00000012 0 1px,#0000 1px 3px),linear-gradient(160deg,#e8a35c,#a8543f 48%,#3b2430);box-shadow:5px 5px #26161e,14px 18px 20px #0006}
+.qr .pz{width:auto;height:86%;aspect-ratio:.8;background:#fff;color:#101010;padding:9px;grid-template-rows:minmax(0,1fr) auto;box-shadow:6px 9px 15px #0005}.qr svg{height:100%;max-width:100%;min-height:0}.qr .pz span{font-weight:800;font-size:16px}
+#ideas{background:#060505;padding-bottom:76px}#gi{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}#gi button{background:none;color:var(--ink);border:1px solid var(--ln);min-height:44px;padding:8px 16px}#gi button[aria-pressed=true]{background:var(--ink);color:var(--no)}
+.r label[hidden]{display:none}#fr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:22px}#fr button{background:radial-gradient(#332d28,#141210);padding:0;border-radius:6px;overflow:hidden}#fr button:hover{filter:brightness(1.25)}
+dialog{border:0;border-radius:10px;background:var(--p);color:var(--ink);width:min(440px,calc(100vw - 24px));max-height:94vh;padding:20px}dialog::backdrop{background:#000000d9}dialog img{display:block;width:100%;max-height:58vh;object-fit:contain;margin-top:14px}dialog p{margin:12px 0 0;color:var(--dim);font-size:15px}
+.az{background:var(--az);padding-block:44px 52px}.az .in{display:grid;grid-template-columns:1.25fr 1fr;gap:24px 56px;align-items:end}.az p{margin:0;font-size:19px;max-width:46ch}
+.bs{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.b{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;border-radius:8px;background:var(--hot);color:#1a1206;font-weight:700;text-decoration:none}.b[hidden]{display:none}.b.s{background:none;color:var(--ink);border:2px solid currentColor}
+.ti{padding-block:72px 30px;display:grid;gap:12px}.ti p{margin:0;color:var(--dim);max-width:60ch}
+#ejemplos{background:var(--cr);color:var(--tx);padding-bottom:76px}#ejemplos .ti p{color:#5c564e}
+.g{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px}figure{margin:0}figure img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:6px}figcaption{padding-top:10px}figcaption b{display:block;font-size:19px}
+#pasos{background:var(--hot);color:#1a1206;padding-bottom:76px}ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}ol li{border-top:3px solid;padding-top:16px}ol p{margin:8px 0 0}
+#contacto{background:var(--az);padding-block:76px}#contacto .in{display:grid;grid-template-columns:1fr 1fr;gap:32px 56px}#contacto p{margin:14px 0 0;max-width:46ch}
+dl{margin:0}dl div{display:flex;gap:16px;justify-content:space-between;border-bottom:1px solid #4a453f;padding:13px 0}dt{font-weight:700}dd{margin:0;text-align:right;color:var(--dim)}
+footer{padding:26px 0 34px;color:var(--dim);font-size:15px}
+#wa{margin:0}#wa a{width:100%}
+main{display:grid;grid-template-columns:minmax(0,1fr) 400px}
+#v{position:sticky;top:0;align-self:start;height:100vh;display:flex;flex-direction:column;justify-content:center;background:#060505}
+canvas{display:block;width:100%;height:auto}
+#s{display:flex;flex-wrap:wrap;gap:4px 28px;padding:14px 20px;align-items:center}
+#s div{color:var(--dim)}#s b{color:var(--ink);font-size:19px;font-weight:600}
+form{background:var(--p);padding:26px 24px 40px;display:grid;gap:22px;align-content:start}
+fieldset{border:0;padding:0;margin:0}legend,label.t{font-weight:600;padding:0;margin-bottom:8px;display:block}
+textarea{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--ln);border-radius:8px;padding:12px;font:inherit;font-size:18px;resize:vertical}
+small{color:var(--dim);font-size:14px}
+.r{display:grid;gap:8px}.r2{grid-template-columns:repeat(2,minmax(0,1fr))}.r3{grid-template-columns:repeat(3,minmax(0,1fr))}.r4{grid-template-columns:repeat(4,minmax(0,1fr))}.r4 label{font-size:13px}.r5{grid-template-columns:repeat(5,minmax(0,1fr))}#D label:first-child{grid-column:1/-1}#X{display:grid;gap:22px}#X[hidden]{display:none}.r svg{width:34px;height:34px;margin:auto;fill:none;stroke:var(--ink);stroke-width:6;stroke-linecap:round;stroke-linejoin:round}@media(max-width:420px){.r5{gap:5px}.r5 label{font-size:13px;padding:8px 0}}
+.r label{position:relative;cursor:pointer;border:1px solid var(--ln);border-radius:8px;background:var(--bg);overflow:hidden;text-align:center;font-size:14px;padding:8px 4px;min-height:44px;display:grid;align-content:center;gap:4px}
+.r input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.r label:has(:checked){outline:2px solid var(--hot);border-color:transparent}
+.r label:has(:focus-visible),button:focus-visible,textarea:focus-visible,#w:focus-visible{outline:3px solid #fff;outline-offset:1px}
+.r i{display:block;height:7px;border-radius:9px;margin:4px 14px}
+.w{padding:0!important}.w img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 90%;display:block}.w span{padding:2px 0 6px}
+#w{width:100%;accent-color:var(--hot);height:44px;margin:0}
+button{font:inherit;font-weight:600;min-height:48px;border-radius:8px;border:0;background:var(--hot);color:#1a1206;padding:10px 18px;cursor:pointer}
+#a{margin:0;padding:12px;border-radius:8px;background:#3b2a10;color:#ffe2ad}#a[hidden]{display:none}
+#a button{display:block;margin-top:8px;min-height:44px;background:#ffcf7a}
+@media(max-width:900px){main{display:block}#v{height:auto;z-index:2}#s{padding:8px 16px;gap:0 18px;font-size:14px}#s b{font-size:16px}form{padding:22px 16px 40px}}
+@media(max-width:900px){.az .in,#contacto .in{grid-template-columns:minmax(0,1fr)}.g,ol{grid-template-columns:repeat(2,minmax(0,1fr))}#pl li:nth-child(n){grid-column:span 6}}
+@media(max-width:600px){.in{padding-inline:16px}header .n{display:none}#po{min-height:0;height:88vw}#po img{object-position:50% 0}#sw{right:16px;bottom:12px}#fr{grid-template-columns:minmax(0,1fr)}.ac{margin:4px 0 0;width:100%}.ac button{flex:1;padding:8px 6px;font-size:14px}.az{padding-block:30px 36px}.ti{padding-top:52px}.lo svg{height:40px}.g{grid-template-columns:minmax(0,1fr)}#pl{gap:26px 12px}#pl li:nth-child(-n+2){grid-column:1/-1}#pl li:nth-child(-n+2) .mu{height:230px}.mu{height:150px}#pl h3{font-size:18px}#pl p{font-size:15px}ol{grid-template-columns:minmax(0,1fr);gap:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#lu{animation:none}}
+</style></head><body>
+<header><div class="in"><a class="lo" href="#inicio"><svg class="lg" viewBox="0 0 1566 248" role="img" aria-label="Punto de Diseño"><path fill-rule="evenodd" d="M142.0 247.1L148.9 245.9L163.6 241.3L179.0 235.2L190.3 229.7L199.9 223.7L209.9 215.8L216.2 209.6L223.2 201.1L230.1 190.3L236.4 177.9L241.6 164.8L246.4 149.4L248.6 137.8L249.6 126.2L249.5 113.8L247.8 100.7L245.6 90.7L242.6 80.6L237.8 69.0L231.8 58.2L224.1 47.4L216.1 38.4L206.1 29.2L196.8 22.4L185.2 15.4L174.4 10.2L162.0 5.6L152.8 3.1L140.4 1.0L128.8 0.0L113.4 0.1L99.5 1.6L91.8 3.2L83.3 5.5L72.5 9.5L59.3 16.2L47.7 24.1L36.2 34.1L25.8 45.1L16.9 57.5L12.9 64.4L9.0 72.9L5.9 81.4L3.6 89.9L2.1 98.4L1.2 106.9L0.5 126.2L0.0 167.9L0.6 244.1L1.4 245.0L2.2 245.2L17.6 246.1L86.4 248.4L121.9 248.4ZM37.7 236.2L30.0 235.2L19.2 233.1L18.2 232.8L17.4 231.2L16.8 174.1L17.5 137.0L19.0 126.2L20.5 119.2L23.7 109.2L27.6 99.9L32.2 91.4L35.9 86.0L40.0 80.6L44.9 75.2L51.6 69.0L57.8 64.3L64.7 59.8L69.4 57.3L78.6 53.6L84.0 52.0L97.2 49.5L104.9 48.8L115.7 48.8L124.2 49.5L129.6 50.5L129.6 51.3L122.7 54.3L113.4 59.6L105.9 65.2L100.0 70.6L94.7 76.8L90.2 83.7L87.6 89.1L84.7 96.8L82.3 106.1L80.5 120.0L80.3 143.2L81.8 188.0L81.8 198.8L80.7 211.9L78.7 218.1L76.3 221.8L72.7 225.8L67.8 229.7L60.9 233.7L57.0 235.2L52.4 236.1L47.0 236.5ZM142.7 161.6L134.2 158.8L127.3 154.8L120.3 148.4L115.6 141.6L112.4 134.7L110.1 125.4L109.7 118.5L110.1 113.1L111.0 108.4L113.3 101.5L116.1 96.1L118.7 92.2L125.0 85.4L131.9 80.4L138.1 77.4L146.6 74.9L151.2 74.4L156.6 74.3L166.7 75.9L174.4 78.8L178.9 81.4L182.9 84.4L188.5 89.9L193.8 97.6L197.1 105.3L198.6 111.5L199.2 119.2L198.6 125.4L197.8 129.3L194.6 137.8L190.7 143.9L184.9 150.1L177.5 155.7L168.2 160.3L162.0 161.9L152.8 162.7ZM108.8 234.5L101.0 233.7L100.8 232.8L102.9 228.9L105.0 222.7L106.8 215.8L108.2 207.3L109.1 194.9L109.1 178.7L109.5 177.8L121.1 183.7L132.7 188.1L143.5 190.6L152.8 191.6L162.0 191.3L172.8 189.0L181.3 186.0L188.2 182.6L192.9 179.6L194.2 179.5L194.1 180.2L191.6 184.9L186.0 194.0L176.9 206.5L172.1 211.9L167.4 216.2L162.8 219.8L158.2 222.8L152.0 226.0L146.6 228.3L139.6 230.6L132.7 232.3L123.4 233.8L115.7 234.4ZM469.1 244.0L483.1 239.3L494.1 234.0L514.1 222.1L525.1 213.7L552.1 209.0L575.1 203.1L597.1 193.0L605.1 188.5L629.1 178.1L657.1 164.5L671.1 158.7L678.1 156.9L679.2 157.9L678.6 159.9L671.6 170.9L666.1 177.2L660.7 187.9L659.8 190.9L659.5 194.9L660.0 203.9L661.8 208.9L665.0 213.9L667.1 216.2L675.1 220.7L684.1 222.0L691.1 222.0L701.7 219.9L707.1 217.6L715.1 215.9L721.1 213.6L731.4 210.9L738.1 207.8L747.5 204.9L755.1 201.3L760.5 199.9L764.1 198.3L779.1 188.7L805.1 177.3L832.1 164.0L833.6 163.9L834.7 166.9L835.9 180.9L837.5 186.9L838.1 201.9L837.8 202.9L832.1 204.1L823.1 204.9L810.1 207.9L801.4 211.9L799.1 213.9L797.6 216.9L797.8 220.9L798.9 224.9L800.1 227.5L802.1 229.7L811.1 234.1L815.1 235.2L820.1 235.6L830.1 234.9L837.1 233.0L841.1 230.9L853.9 220.9L857.1 217.1L860.1 211.4L882.1 208.2L889.1 205.4L904.1 202.9L911.1 201.1L921.1 196.4L926.5 194.9L938.1 188.6L962.7 177.9L982.1 168.5L983.1 168.6L983.1 169.9L981.6 173.9L979.3 184.9L980.9 199.9L984.1 205.9L988.1 211.2L992.1 215.1L995.1 217.1L1000.1 219.3L1009.1 221.1L1017.1 221.8L1027.1 221.0L1043.1 218.1L1063.1 211.4L1069.1 208.1L1079.1 205.1L1086.1 201.7L1095.1 198.5L1103.1 193.5L1129.1 180.8L1140.1 176.1L1187.1 151.0L1198.1 144.4L1202.1 143.1L1204.1 143.4L1205.6 144.9L1205.4 150.9L1201.4 162.9L1196.9 171.9L1193.5 182.9L1188.1 195.1L1185.8 202.9L1186.1 206.9L1188.6 211.9L1191.3 214.9L1195.1 216.6L1199.1 216.2L1203.7 212.9L1219.1 192.0L1223.1 187.5L1238.8 176.9L1244.1 171.7L1254.4 165.9L1263.1 159.3L1266.1 157.5L1271.1 156.2L1273.1 156.7L1274.0 157.9L1278.7 179.9L1286.9 194.9L1289.1 197.1L1298.7 203.9L1309.1 208.3L1323.1 210.0L1337.1 210.3L1342.1 210.0L1352.1 208.2L1366.1 204.2L1379.1 199.2L1393.1 192.2L1401.1 187.3L1418.1 180.6L1418.6 181.9L1415.6 186.9L1414.5 192.9L1411.7 198.9L1411.3 202.9L1412.9 210.9L1416.1 217.8L1419.1 221.5L1425.1 225.2L1432.1 227.3L1442.1 227.2L1449.1 226.1L1462.5 221.9L1467.1 219.7L1475.9 212.9L1484.1 204.5L1486.1 204.3L1499.1 205.9L1508.1 205.9L1522.1 205.0L1533.1 203.1L1548.9 197.9L1558.1 194.1L1564.1 190.7L1565.6 188.9L1565.9 186.9L1565.2 184.9L1564.1 183.7L1562.1 182.6L1560.1 182.4L1557.1 183.1L1552.1 185.9L1545.1 188.5L1524.1 195.3L1519.1 195.9L1513.1 195.7L1503.1 196.4L1492.9 194.9L1492.0 193.9L1492.3 192.9L1500.2 177.9L1502.2 171.9L1503.6 157.9L1502.5 145.9L1501.1 141.9L1498.1 136.0L1494.1 130.8L1490.1 128.2L1486.1 126.5L1483.1 125.6L1477.5 124.9L1468.8 125.9L1460.1 128.5L1450.1 132.9L1445.7 135.9L1441.1 140.5L1439.1 144.4L1437.5 154.9L1437.9 158.9L1437.7 159.9L1436.1 161.0L1427.2 163.9L1404.1 174.8L1399.1 178.1L1392.1 180.6L1383.1 186.1L1369.1 192.2L1357.1 196.3L1348.1 198.4L1335.1 198.7L1331.1 198.2L1327.1 197.2L1322.1 195.1L1318.6 191.9L1314.2 184.9L1311.2 176.9L1305.7 166.9L1303.7 158.9L1299.0 147.9L1297.1 145.2L1295.1 143.5L1289.1 140.7L1285.1 139.8L1280.1 139.8L1272.3 141.9L1265.1 144.9L1253.1 151.7L1245.1 158.3L1240.1 160.7L1229.1 169.4L1227.1 170.5L1226.5 169.9L1226.8 167.9L1229.2 162.9L1231.0 155.9L1234.4 146.9L1235.1 140.9L1235.1 134.9L1234.2 130.9L1233.1 128.6L1231.4 125.9L1229.1 123.8L1223.1 120.9L1218.1 120.2L1211.6 120.9L1203.5 123.9L1193.0 131.9L1174.8 142.9L1170.1 147.2L1156.1 154.7L1148.1 159.9L1142.1 162.6L1137.1 166.1L1125.1 172.4L1115.1 176.8L1111.1 179.3L1099.1 183.7L1095.1 186.4L1086.1 191.2L1070.4 196.9L1065.1 199.5L1058.1 200.9L1042.1 205.5L1034.1 206.2L1024.1 206.2L1019.1 205.6L1014.1 203.5L1012.0 201.9L1010.0 198.9L1007.6 192.9L1006.6 187.9L1007.1 186.4L1014.1 183.4L1022.1 179.1L1038.7 167.9L1045.4 161.9L1052.7 152.9L1054.5 148.9L1055.1 144.9L1054.3 139.9L1053.5 137.9L1052.1 135.8L1049.1 133.5L1047.1 132.7L1041.1 132.1L1034.1 132.7L1031.1 133.4L1020.2 137.9L1002.1 146.7L977.1 160.3L965.1 164.8L944.1 174.7L938.1 178.4L931.1 180.8L922.1 186.0L911.1 190.1L897.1 194.2L888.1 195.8L883.1 197.6L863.1 200.3L862.3 198.9L862.8 187.9L862.3 172.9L858.8 160.9L857.8 152.9L857.9 148.9L862.1 144.3L870.4 137.9L878.1 126.8L880.5 119.9L880.3 116.9L879.3 113.9L876.1 108.7L872.1 105.4L868.1 104.6L858.1 106.7L850.1 109.9L845.8 112.9L839.3 119.9L837.1 124.9L836.4 128.9L832.9 136.9L832.2 142.9L832.6 150.9L831.1 152.4L818.1 160.4L811.1 162.7L786.6 173.9L779.1 178.4L773.1 180.4L754.1 191.1L732.1 199.8L726.1 200.9L700.1 208.7L690.1 208.3L688.1 207.4L686.8 205.9L686.6 201.9L687.6 195.9L691.7 184.9L699.5 174.9L704.8 165.9L709.3 159.9L711.4 155.9L712.1 152.9L711.6 146.9L709.1 142.6L703.1 138.7L700.1 137.7L696.1 137.3L690.1 137.9L682.1 140.6L657.1 152.7L643.1 160.7L636.3 162.9L625.1 168.4L611.1 174.4L605.1 178.3L600.1 179.9L593.2 182.9L584.1 188.1L570.1 194.2L553.1 198.3L542.1 199.6L541.4 198.9L542.0 197.9L549.2 186.9L556.3 170.9L558.4 163.9L561.1 151.9L562.9 139.9L563.4 128.9L562.7 118.9L559.4 105.9L555.1 94.0L550.2 84.9L545.1 78.4L540.1 73.7L533.1 68.7L510.1 55.6L502.1 51.9L502.4 49.9L505.1 46.3L511.1 41.4L515.1 39.9L524.1 39.3L526.5 37.9L527.3 34.9L526.7 32.9L525.1 31.0L521.1 29.1L516.1 28.6L513.8 28.9L508.1 30.9L500.1 34.8L494.5 38.9L485.1 47.5L470.1 46.0L433.1 47.7L427.1 48.6L416.1 51.6L391.1 60.5L370.6 69.9L363.1 74.3L354.1 80.9L340.7 92.9L331.9 101.9L326.9 107.9L319.9 118.9L313.9 131.9L313.1 134.9L311.5 148.9L312.1 157.9L315.1 165.7L317.1 168.2L321.1 171.5L330.1 176.1L336.1 177.9L342.1 179.0L351.1 178.1L357.1 177.0L368.9 172.9L380.1 166.3L391.7 157.9L399.1 150.9L409.0 138.9L413.1 131.7L420.4 112.9L421.6 107.9L421.4 103.9L418.4 97.9L414.1 94.0L408.1 91.7L406.1 91.7L404.1 92.7L403.1 93.9L402.2 96.9L400.7 110.9L397.5 125.9L394.3 132.9L388.6 141.9L380.4 151.9L370.1 160.2L359.1 166.1L354.1 167.5L348.1 168.1L341.2 165.9L337.9 162.9L336.7 159.9L335.8 154.9L335.9 142.9L337.8 130.9L341.9 118.9L346.9 109.9L354.1 102.0L372.1 84.0L377.1 80.1L387.1 74.3L404.1 66.5L412.1 63.4L421.1 60.9L434.1 56.4L440.1 55.6L460.1 56.4L474.2 58.9L474.5 59.9L473.5 61.9L460.9 80.9L457.5 88.9L452.1 98.9L447.5 108.9L442.1 115.5L440.1 118.9L430.5 139.9L408.0 179.9L397.2 202.9L395.1 205.9L383.1 219.3L378.1 222.8L369.9 229.9L364.1 233.2L355.1 236.3L345.1 237.6L337.1 237.5L332.1 236.4L327.1 234.4L322.1 231.1L319.7 226.9L318.5 214.9L316.8 211.9L315.1 211.1L313.1 210.8L311.1 211.4L307.1 213.8L303.0 216.9L300.1 221.3L299.6 226.9L300.1 229.2L301.9 232.9L306.0 237.9L313.1 243.0L326.1 247.2L333.1 248.4L349.1 248.0L359.1 246.0L378.1 237.2L390.1 230.2L404.1 220.0L414.3 210.9L424.3 198.9L434.5 179.9L450.2 156.9L452.5 151.9L455.7 141.9L459.1 137.8L462.1 132.5L472.8 106.9L486.2 82.9L494.8 64.9L496.1 64.5L499.1 65.7L508.1 70.8L513.1 74.9L522.4 84.9L532.3 102.9L534.6 107.9L535.5 111.9L536.7 127.9L536.4 141.9L535.4 147.9L531.9 158.9L529.4 169.9L527.3 174.9L521.1 181.7L510.3 196.9L502.2 204.9L500.1 206.2L484.1 209.4L467.1 209.8L445.1 213.3L429.1 214.7L424.1 215.7L419.1 217.5L416.1 219.5L413.8 221.9L411.8 225.9L411.7 231.9L414.1 236.9L421.3 242.9L430.1 247.3L434.1 248.2L439.1 248.4L450.1 248.1ZM1473.1 183.7L1469.7 179.9L1467.5 175.9L1462.5 157.9L1462.6 142.9L1466.1 137.1L1469.1 136.2L1472.1 136.3L1474.1 137.2L1483.3 145.9L1485.9 157.9L1484.7 171.9L1481.5 183.9L1479.7 186.9L1478.1 187.4ZM1441.1 214.9L1439.4 212.9L1438.7 210.9L1438.3 206.9L1438.7 200.9L1439.9 193.9L1442.5 184.9L1445.0 179.9L1446.1 179.1L1454.1 187.9L1465.1 196.0L1470.1 198.6L1470.8 199.9L1468.1 203.4L1461.1 209.6L1451.1 215.1L1445.1 216.1ZM456.1 237.4L448.1 237.4L434.1 232.9L429.4 229.9L428.1 228.1L428.1 226.9L429.7 224.9L432.1 224.1L486.1 218.5L487.3 218.9L485.9 220.9L480.4 225.9L473.1 231.3L460.1 236.4ZM1009.9 172.9L1016.0 163.9L1023.1 156.6L1034.1 147.7L1036.1 147.1L1037.1 147.5L1037.5 148.9L1035.7 152.9L1026.1 163.8L1014.1 172.3L1011.1 173.8L1010.1 173.6ZM825.1 222.5L815.1 222.2L811.1 221.1L810.7 219.9L812.1 218.5L815.1 217.4L828.1 215.5L834.1 215.1L834.6 215.9L834.3 216.9L832.1 219.5L829.1 221.4ZM858.1 131.3L858.8 127.9L862.1 122.1L865.1 119.3L867.1 119.0L867.5 119.9L866.8 121.9L863.9 126.9L860.1 130.8L859.1 131.5ZM1099.1 51.8L1102.4 47.9L1105.1 43.2L1106.4 39.9L1107.8 32.9L1107.8 26.9L1107.3 21.9L1106.3 17.9L1103.4 11.9L1101.1 8.7L1097.1 4.8L1091.9 1.9L1088.1 0.6L1080.1 0.0L1075.5 0.9L1070.1 3.4L1066.5 5.9L1061.3 11.9L1058.8 16.9L1057.1 23.9L1056.7 29.9L1057.2 35.9L1059.1 42.6L1062.0 47.9L1066.6 52.9L1070.1 55.3L1075.1 57.5L1081.1 58.6L1087.1 58.1L1091.1 56.9L1095.1 54.9ZM1073.1 51.0L1068.6 44.9L1066.5 38.9L1065.4 28.9L1066.7 18.9L1068.0 14.9L1070.1 10.9L1074.1 6.7L1079.1 4.3L1086.1 4.5L1090.1 6.4L1093.9 9.9L1096.3 13.9L1097.7 17.9L1098.8 22.9L1099.2 28.9L1098.7 35.9L1097.6 40.9L1095.6 45.9L1093.7 48.9L1091.1 51.5L1088.1 53.3L1084.1 54.4L1081.1 54.5L1077.1 53.5ZM1315.8 51.9L1319.1 48.9L1322.8 43.9L1325.1 37.9L1326.1 31.9L1326.0 25.9L1325.1 20.3L1323.2 14.9L1320.1 9.9L1314.1 4.9L1306.1 1.8L1300.1 1.2L1275.1 1.5L1274.5 2.9L1275.1 4.3L1281.1 5.4L1282.3 6.9L1282.4 49.9L1282.3 51.9L1281.1 53.2L1275.1 54.2L1274.4 55.9L1274.9 56.9L1278.1 57.3L1302.1 57.1L1310.1 55.1ZM1290.4 52.9L1289.8 17.9L1290.4 5.9L1292.1 4.9L1303.1 5.5L1306.1 6.5L1310.1 9.1L1313.5 12.9L1315.5 16.9L1316.5 19.9L1317.4 26.9L1316.6 37.9L1313.8 44.9L1310.5 48.9L1307.1 51.3L1300.1 53.4L1292.1 53.6ZM574.2 51.9L574.1 35.9L575.1 35.3L583.1 34.9L588.1 34.1L591.8 32.9L596.7 29.9L599.1 27.3L601.3 22.9L602.1 16.9L601.3 12.9L599.5 8.9L596.8 5.9L593.1 3.5L588.1 1.8L579.1 1.2L559.1 1.5L558.5 2.9L559.1 4.3L565.1 5.4L566.2 6.9L566.4 50.9L566.1 52.2L565.1 53.3L559.9 53.9L558.6 54.9L558.4 55.9L558.9 56.9L560.1 57.3L579.1 57.3L581.4 56.9L581.8 55.9L581.1 54.2L575.1 53.2ZM579.1 31.2L575.1 31.0L574.1 30.2L573.8 28.9L574.1 6.9L575.1 5.1L576.1 4.9L584.1 5.3L589.1 7.3L592.6 10.9L594.2 16.9L593.5 22.9L590.4 27.9L586.1 30.4ZM1303.1 125.1L1314.0 120.9L1317.0 117.9L1318.2 114.9L1317.6 112.9L1316.1 111.3L1314.1 110.6L1305.1 111.7L1295.1 111.0L1292.4 109.9L1284.1 104.9L1278.1 102.8L1273.1 101.8L1269.1 102.5L1258.1 106.5L1252.1 110.9L1246.1 113.9L1244.4 115.9L1243.9 117.9L1245.1 121.6L1246.6 122.9L1248.1 123.4L1251.1 123.0L1256.1 119.4L1260.1 117.4L1264.1 116.9L1267.1 117.7L1279.1 123.0L1291.1 125.8L1295.1 126.1ZM852.8 55.9L852.9 6.9L853.2 5.9L854.1 5.4L859.1 4.4L860.0 2.9L859.8 1.9L858.1 1.2L843.1 1.2L841.1 1.3L840.1 2.0L840.1 3.7L841.1 4.5L847.1 5.3L848.4 5.9L848.7 6.9L848.7 37.9L848.1 41.6L846.1 39.9L818.5 1.9L815.1 1.2L807.1 1.2L805.7 1.9L805.5 2.9L806.1 4.3L811.1 5.4L812.0 6.9L812.2 49.9L812.0 51.9L811.4 52.9L806.1 53.9L805.1 54.8L805.4 56.9L807.1 57.3L823.1 57.3L824.5 56.9L825.0 55.9L824.9 54.9L824.1 54.1L818.1 53.1L816.5 51.9L816.3 16.9L817.1 13.7L819.3 15.9L848.6 55.9L850.1 57.5L851.1 57.8L852.1 57.5ZM1444.9 55.9L1445.3 43.9L1444.9 42.9L1442.1 42.5L1441.1 42.8L1440.5 43.9L1439.3 50.9L1438.1 52.9L1419.1 53.2L1418.1 53.0L1417.2 51.9L1416.8 32.9L1416.9 31.9L1417.9 30.9L1429.0 30.9L1429.7 31.9L1431.1 38.1L1433.1 38.6L1434.1 38.1L1434.5 36.9L1434.5 20.9L1433.7 18.9L1431.1 19.1L1429.1 26.4L1419.1 26.6L1417.2 25.9L1416.8 17.9L1417.5 5.9L1419.1 5.3L1436.1 5.4L1437.5 6.9L1439.1 15.3L1440.1 16.1L1442.1 16.1L1443.5 14.9L1443.3 4.9L1442.8 1.9L1440.1 1.2L1402.1 1.5L1401.5 2.9L1402.1 4.3L1408.1 5.4L1409.3 6.9L1409.4 49.9L1409.2 51.9L1408.1 53.2L1402.1 54.3L1401.5 55.9L1401.9 56.9L1405.1 57.3L1444.1 57.1ZM714.8 54.9L717.1 52.7L719.6 48.9L721.4 43.9L722.1 39.9L722.4 6.9L723.1 5.5L729.1 4.3L729.8 2.9L729.5 1.9L727.1 1.2L712.1 1.2L709.9 1.9L710.1 4.1L717.1 5.6L718.0 6.9L718.1 36.9L716.8 43.9L714.1 48.8L711.6 50.9L709.1 52.0L704.1 52.7L700.1 52.5L697.1 51.5L693.1 48.2L690.6 42.9L689.6 35.9L689.9 6.9L691.1 5.4L698.1 4.1L698.3 1.9L697.1 1.2L678.1 1.2L675.2 1.9L675.2 3.9L681.1 5.3L682.0 6.9L682.3 39.9L684.1 47.6L686.7 51.9L691.3 55.9L698.1 58.3L703.1 58.6L708.1 58.0L711.1 57.0ZM970.1 54.5L963.1 53.3L961.9 51.9L961.5 41.9L961.9 6.9L963.1 5.4L974.1 5.5L975.4 7.9L976.7 14.9L978.1 16.1L980.1 16.1L981.1 15.3L981.4 13.9L980.6 1.9L978.1 1.2L936.1 1.3L935.2 1.9L934.9 2.9L934.4 13.9L935.2 15.9L938.1 16.0L939.1 15.0L941.1 5.8L943.1 5.3L952.1 5.3L953.5 5.9L953.9 6.9L954.1 50.9L953.1 53.0L946.1 54.3L945.5 55.9L945.9 56.9L953.1 57.3L970.0 56.9L970.5 55.9ZM730.8 92.9L740.4 88.9L742.1 86.8L743.2 83.9L743.4 79.9L742.1 75.9L739.1 72.9L736.1 71.8L731.1 71.7L720.7 75.9L717.5 78.9L715.1 84.2L715.0 88.9L716.4 90.9L719.1 92.9L724.1 94.2Z"/></svg></a><a class="n" href="#disena">Diseña el tuyo</a><a class="n" href="#productos">Productos</a><a class="n" href="#ideas">Ideas</a><a class="n" href="#ejemplos">Ejemplos</a><a class="n" href="#pasos">Cómo funciona</a><a href="#contacto">Contacto</a></div></header>
+<section id="inicio"><div id="po"><img src="apagado.jpg" width="2000" height="1125" alt=""><img id="lu" src="portada.jpg" width="2000" height="1125" alt="Logotipo de Punto de Diseño en acrílico blanco con luz cálida detrás, sobre una mesa de taller"><button type="button" id="sw" aria-pressed="true">Apagar la luz</button></div>
+<div class="az"><div class="in"><h1>Letreros de neón, acrílico y luz para tu negocio</h1><div><form id="hf"><label for="ht">Escribe el nombre de tu negocio y míralo encendido</label><div><input id="ht" maxlength="40" autocomplete="off" placeholder="Café Luz"><button>Encender</button></div></form></div></div></div></section>
+<section id="disena"><div class="in ti"><h2>Diseña tu neón</h2><p>Pruébalo en una foto de tu propia pared, gíralo en 3D y mándalo a quien quieras.</p></div><main>
+<section id="v" aria-label="Vista previa"><canvas id="c" width="1400" height="1050" role="img" aria-label="Vista previa del letrero"></canvas><div id="v3" hidden></div>
+<div id="s"><div>Medida <b id="m">–</b></div><div>Tira aprox. <b id="l">–</b></div><div class="ac"><button type="button" id="b3" aria-pressed="false">Ver en 3D</button><button type="button" id="es">Reescribir</button><button type="button" id="on" aria-pressed="true">Apagar</button></div></div></section>
+<form id="f">
+<div><label class="t" for="t">Tu texto</label><textarea id="t" rows="2" maxlength="60">Tu Negocio</textarea><small>Hasta 3 renglones. Usa Enter para bajar.</small></div>
+<p id="a" role="status" hidden></p>
+<fieldset><legend>Estilo de letra</legend><div class="r r2" id="F"></div></fieldset>
+<fieldset><legend>Color</legend><div class="r r5" id="C"></div></fieldset>
+<fieldset><legend>Icono</legend><div class="r r4" id="I"></div></fieldset>
+<div id="X" hidden><fieldset><legend>Lugar del icono</legend><div class="r r2" id="O"></div></fieldset>
+<fieldset><legend>Tamaño del icono</legend><div class="r r3" id="Z"></div></fieldset>
+<fieldset><legend>Color del icono</legend><div class="r r5" id="D"></div></fieldset></div>
+<div><label class="t" for="w">Ancho del letrero: <span id="wv"></span></label><input type="range" id="w" min="30" max="150" step="5" value="100"></div>
+<fieldset><legend>Base de acrílico</legend><div class="r r2" id="B"></div></fieldset>
+<fieldset><legend>Véelo en</legend><label class="b s fo" for="foto">Subir foto de mi pared</label><input type="file" id="foto" accept="image/*">
+<div id="fx" hidden><label class="t" for="pm">Ancho de pared que se ve en tu foto: <span id="pv"></span></label><input type="range" id="pm" min="1" max="6" step="0.1" value="2.5"><small>Arrastra el letrero para acomodarlo. Tu foto no se sube a internet.</small></div><div class="r r3" id="P"></div></fieldset>
+<button type="button" id="cp">Crear imagen para compartir</button>
+<button type="button" id="k">Copiar mi pedido</button>
+<p id="wa" hidden><a class="b" id="wl" target="_blank" rel="noopener">Pedir por WhatsApp</a></p>
+<small>Vista ilustrativa a escala. La medida final, el color y el precio se confirman antes de fabricar.</small>
+</form></main></section>
+<section id="productos"><div class="in"><div class="ti"><h2>Tu nombre en todo lo que hacemos</h2><p>Escríbelo una vez y compáralo en los diez productos. Son ilustraciones, no fotos.</p></div>
+<div id="pf"><label for="pt">Tu nombre o el de tu negocio</label><input id="pt" maxlength="22" autocomplete="off" value="Tu Negocio"></div><ul id="pl"><li class="neon"><div class="mu"><canvas id="pn" width="640" height="400" role="img" aria-label="Tu nombre en neón"></canvas></div><h3>Neón LED</h3><p>Para negocios, eventos o el nombre de tu habitación.</p><a data-p="Neón LED" target="_blank" rel="noopener">Cotizar neón LED</a></li>
+<li class="halo"><div class="mu"><div class="pz"><span class="nm"></span></div></div><h3>Acrílico con luz trasera</h3><p>Letras con halo de luz sobre la pared.</p><a data-p="Acrílico con luz trasera" target="_blank" rel="noopener">Cotizar acrílico con luz trasera</a></li>
+<li class="l3d"><div class="mu"><div class="pz"><span class="nm"></span></div></div><h3>Letras 3D</h3><p>Letras individuales de acrílico con corte CNC.</p><a data-p="Letras 3D" target="_blank" rel="noopener">Cotizar letras 3D</a></li>
+<li class="caja"><div class="mu"><div class="pz"><span class="nm"></span></div></div><h3>Caja de luz</h3><p>Se ve de día y de noche.</p><a data-p="Caja de luz" target="_blank" rel="noopener">Cotizar caja de luz</a></li>
+<li class="prem"><div class="mu"><div class="pz"><span class="nm"></span></div></div><h3>Acrílico Premium</h3><p>Para recepciones y oficinas.</p><a data-p="Acrílico Premium" target="_blank" rel="noopener">Cotizar acrílico Premium</a></li>
+<li class="delu"><div class="mu"><div class="pz"><span class="nm"></span></div></div><h3>Acrílico Deluxe</h3><p>Doble capa con relieve.</p><a data-p="Acrílico Deluxe" target="_blank" rel="noopener">Cotizar acrílico Deluxe</a></li>
+<li class="tran"><div class="mu"><div class="pz"><span class="nm"></span></div></div><h3>Acrílico transparente</h3><p>Con vinil y efecto flotante.</p><a data-p="Acrílico transparente" target="_blank" rel="noopener">Cotizar acrílico transparente</a></li>
+<li class="juni"><div class="mu"><div class="pz"><span class="nm"></span></div></div><h3>Acrílico Junior</h3><p>La opción económica.</p><a data-p="Acrílico Junior" target="_blank" rel="noopener">Cotizar acrílico Junior</a></li>
+<li class="canv"><div class="mu"><div class="pz"><span class="nm"></span></div></div><h3>Canvas</h3><p>Fotos, arte o tu marca en gran formato.</p><a data-p="Canvas" target="_blank" rel="noopener">Cotizar canvas</a></li>
+<li class="qr"><div class="mu"><div class="pz"><svg role="img" aria-label="Código QR que abre el Facebook de Punto de Diseño" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 33 33" class="segno"><path fill="#fff" d="M0 0h33v33h-33z"/><path class="qrline" stroke="#101010" d="M2 2.5h7m1 0h2m2 0h1m1 0h1m3 0h1m3 0h7m-29 1h1m5 0h1m1 0h1m1 0h1m5 0h2m1 0h1m2 0h1m5 0h1m-29 1h1m1 0h3m1 0h1m1 0h2m2 0h2m1 0h1m6 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m2 0h2m2 0h1m2 0h2m2 0h1m1 0h1m1 0h3m1 0h1m-29 1h1m1 0h3m1 0h1m1 0h4m1 0h2m1 0h1m1 0h2m2 0h1m1 0h3m1 0h1m-29 1h1m5 0h1m2 0h3m1 0h2m2 0h1m4 0h1m5 0h1m-29 1h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m-20 1h2m2 0h1m1 0h1m-16 1h1m2 0h6m2 0h2m2 0h1m1 0h2m2 0h1m2 0h1m1 0h3m-29 1h4m1 0h1m2 0h3m1 0h1m2 0h1m1 0h4m2 0h2m1 0h2m-25 1h1m2 0h4m2 0h1m1 0h3m6 0h1m2 0h1m-25 1h4m1 0h1m3 0h2m3 0h2m1 0h1m5 0h1m2 0h1m-28 1h1m1 0h1m1 0h2m2 0h1m2 0h1m1 0h1m1 0h1m3 0h1m1 0h2m4 0h1m-26 1h1m1 0h1m1 0h1m5 0h1m1 0h2m5 0h1m1 0h5m-27 1h2m1 0h2m1 0h3m2 0h1m1 0h2m1 0h6m2 0h1m1 0h1m-28 1h5m2 0h1m1 0h2m6 0h2m1 0h4m1 0h1m1 0h1m-29 1h1m1 0h1m2 0h3m1 0h1m1 0h1m1 0h3m3 0h2m4 0h1m-26 1h5m2 0h2m2 0h1m1 0h1m1 0h1m1 0h1m1 0h2m3 0h1m1 0h2m-28 1h2m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h2m2 0h1m2 0h1m-29 1h2m1 0h3m4 0h1m1 0h2m2 0h1m4 0h6m-27 1h2m1 0h4m5 0h2m1 0h3m2 0h8m-20 1h3m3 0h2m1 0h2m1 0h1m3 0h2m-26 1h7m1 0h1m2 0h1m2 0h2m3 0h2m1 0h1m1 0h2m-26 1h1m5 0h1m1 0h2m1 0h1m5 0h4m3 0h1m2 0h2m-29 1h1m1 0h3m1 0h1m1 0h1m2 0h1m1 0h4m2 0h7m1 0h1m-28 1h1m1 0h3m1 0h1m1 0h1m1 0h1m1 0h5m2 0h1m1 0h1m1 0h1m4 0h1m-29 1h1m1 0h3m1 0h1m2 0h1m2 0h4m3 0h1m1 0h1m1 0h2m1 0h3m-29 1h1m5 0h1m2 0h1m2 0h1m1 0h2m2 0h1m2 0h3m1 0h2m1 0h1m-29 1h7m1 0h2m2 0h1m1 0h1m4 0h2m3 0h2"/></svg>
+<span>Escanéame</span></div></div><h3>Letrero QR</h3><p>Para menú, Wi-Fi, Instagram, pagos o reseñas.</p><a data-p="Letrero QR" target="_blank" rel="noopener">Cotizar letrero QR</a></li>
+</ul><p id="tm">También hacemos diseño gráfico, impresión digital, stickers y vinil.</p></div></section>
+<section id="ideas"><div class="in"><div class="ti"><h2>¿No sabes qué poner?</h2><p>Elige tu giro y toca una frase para verla en la pared. Luego la cambias a tu gusto.</p></div>
+<div id="gi" role="group" aria-label="Giros"></div><div id="fr"></div><button type="button" class="b" id="az">Sorpréndeme</button></div></section>
+<section id="ejemplos"><div class="in"><div class="ti"><h2>Así se pueden ver terminados</h2><p>Neones de muestra hechos en 3D, con negocios inventados.</p></div><div class="g">
+<figure><img src="cafe-nube.jpg" width="1100" height="880" loading="lazy" alt="Letrero de neón Café Nube"><figcaption><b>Café Nube</b>Cafetería. Neón sobre madera y acrílico, 121 × 92 cm</figcaption></figure>
+<figure><img src="el-comal.jpg" width="1100" height="880" loading="lazy" alt="Letrero de neón El Comal"><figcaption><b>El Comal</b>Taquería. Acrílico al contorno, 107 × 75 cm</figcaption></figure>
+<figure><img src="coral.jpg" width="1100" height="880" loading="lazy" alt="Letrero de neón Coral"><figcaption><b>Coral</b>Salón de uñas. Acrílico al contorno, 114 × 65 cm</figcaption></figure>
+<figure><img src="navaja.jpg" width="1100" height="880" loading="lazy" alt="Letrero de neón Navaja"><figcaption><b>Navaja</b>Barbería. Acrílico rectangular, 132 × 68 cm</figcaption></figure>
+<figure><img src="titan.jpg" width="1100" height="880" loading="lazy" alt="Letrero de neón Titán"><figcaption><b>Titán</b>Gimnasio. Acrílico rectangular, 131 × 71 cm</figcaption></figure>
+<figure><img src="medianoche.jpg" width="1100" height="880" loading="lazy" alt="Letrero de neón Medianoche"><figcaption><b>Medianoche</b>Bar. Acrílico rectangular, 148 × 58 cm</figcaption></figure>
+</div></div></section>
+<section id="pasos"><div class="in"><div class="ti" style="color:inherit"><h2>Así se hace tu letrero</h2></div><ol>
+<li><h3>Lo eliges</h3><p>Diseñas tu neón aquí, escoges un producto o nos mandas tu logo.</p></li>
+<li><h3>Lo cotizamos</h3><p>Revisamos que se pueda fabricar y te damos medida y precio finales.</p></li>
+<li><h3>Lo apruebas</h3><p>Ves el diseño definitivo antes de que cortemos el material.</p></li>
+<li><h3>Lo fabricamos</h3><p>Cortamos, armamos y revisamos cada pieza antes de entregarla.</p></li></ol></div></section>
+<section id="contacto"><div class="in"><div><h2>¿Ya tienes una idea?</h2><p>Diséñala arriba, copia tu pedido y mándanoslo. Si todavía no sabes qué quieres, cuéntanos de tu negocio.</p><div class="bs"><a class="b" href="#disena">Diseñar mi letrero</a><a class="b s" id="ct" target="_blank" rel="noopener" hidden>Escribir por WhatsApp</a></div></div>
+<dl><div><dt>WhatsApp</dt><dd>668 368 0894</dd></div><div><dt>Teléfono</dt><dd><a href="tel:+526682393308">668 239 3308</a></dd></div><div><dt>Correo</dt><dd><a href="mailto:puntodediseno01@gmail.com">puntodediseno01@gmail.com</a></dd></div><div><dt>Dirección</dt><dd>Blvd. Río Fuerte 768, 81240, Los Mochis, Sinaloa</dd></div><div><dt>Horario</dt><dd>Por confirmar</dd></div><div><dt>Facebook</dt><dd><a href="https://www.facebook.com/puntodediseno01/">Punto de Diseño</a></dd></div><div><dt>Instagram y TikTok</dt><dd>Punto de Diseño</dd></div></dl></div></section>
+<dialog id="dg" aria-labelledby="dt"><h3 id="dt">Tu letrero, listo para compartir</h3><img id="di" alt="Imagen de tu letrero para compartir"><p id="dm"></p><div class="bs"><button type="button" id="ds" hidden>Compartir</button><a class="b" id="dd" download="mi-neon.jpg" hidden>Descargar</a><button type="button" id="dl" hidden>Copiar enlace</button><button type="button" id="dc">Cerrar</button></div></dialog>
+<footer><div class="in">Punto de Diseño. Propuesta de página, con datos por confirmar.</div></footer>
+<script>{
+// Número de WhatsApp con lada de país y sin espacios, por ejemplo 52 + 10 dígitos. Vacío: solo se copia el pedido.
+const WHATSAPP='526683680894';
+const $=i=>document.getElementById(i),W=1400,H=1050,PM0=W/2.127;
+let PM=PM0,EST=null,OX=0,OY=0,FAST=false,turno=0;
+const C=[["Blanco frío","226,240,255"],["Cálido","255,196,120"],["Amarillo","255,205,20"],["Naranja","255,110,10"],["Rojo","255,28,22"],["Rosa","255,40,130"],["Morado","150,50,255"],["Azul","30,90,255"],["Celeste","20,205,255"],["Verde","30,255,90"]];
+const B=["Al contorno","Rectangular"],P=[["taller","El taller"],["bar","Follaje"],["concreto","Concreto"],["azulejo","Azulejo"],["fiesta","Fiesta"],["rosa","Muro rosa"],["foto","Tu pared"]];
+const I=[["Corazón",["M50 90 C20 66 5 50 5 31 C5 15 17 7 28 7 C39 7 47 14 50 24 C53 14 61 7 72 7 C83 7 95 15 95 31 C95 50 80 66 50 90 Z"]],
+["Estrella",["M50.0 4.0 L62.3 35.0 L95.7 37.2 L70.0 58.5 L78.2 90.8 L50.0 73.0 L21.8 90.8 L30.0 58.5 L4.3 37.2 L37.7 35.0 Z"]],
+["Corona",["M12 84 L4 26 L30 52 L50 12 L70 52 L96 26 L88 84 Z"]],
+["Rayo",["M58 4 L18 56 L46 56 L38 96 L82 40 L54 40 Z"]],
+["Luna",["M60 6 A45 45 0 1 0 94 66 A38 38 0 0 1 60 6 Z"]],
+["Flor",["M38.2 33.8 C8.5 3.9 91.5 3.9 61.8 33.8 C81.0 -3.7 106.6 75.2 69.0 56.2 C110.6 62.9 43.5 111.7 50.0 70.0 C56.5 111.7 -10.6 62.9 31.0 56.2 C-6.6 75.2 19.0 -3.7 38.2 33.8 Z","M41 50 A9 9 0 1 1 59 50 A9 9 0 1 1 41 50 Z"]],
+["Carita",["M5 50 A45 45 0 1 1 95 50 A45 45 0 1 1 5 50 Z","M27 58 C32 80 68 80 73 58","M36 32 V43","M64 32 V43"]],
+["Globo",["M50 70 C26 62 18 46 18 33 A32 31 0 0 1 82 33 C82 46 74 62 50 70 Z","M50 70 C38 80 62 86 50 97"]],
+["Nota",["M34 78 V20 L82 8 V68","M10 78 A12 12 0 1 1 34 78 A12 12 0 1 1 10 78 Z","M58 68 A12 12 0 1 1 82 68 A12 12 0 1 1 58 68 Z"]],
+["Café",["M12 38 H74 V62 A24 24 0 0 1 50 86 H36 A24 24 0 0 1 12 62 Z","M74 45 H80 A11 11 0 0 1 80 67 H73","M33 27 C25 19 41 13 33 4","M53 27 C45 19 61 13 53 4"]],
+["Cerveza",["M20 36 V94 H68 V36","M68 48 H78 A8 8 0 0 1 86 56 V72 A8 8 0 0 1 78 80 H68","M20 36 C6 36 6 18 21 19 C25 3 46 3 50 14 C64 5 82 18 68 36 Z"]],
+["Copa",["M8 10 H92 L50 55 Z","M50 55 V93","M28 93 H72"]],
+["Taco",["M5 80 A45 45 0 0 1 95 80 Z","M11 58 C2 44 14 34 25 39 C25 24 42 18 50 29 C58 17 76 23 75 38 C88 33 99 45 89 58"]],
+["Tijeras",["M31 72 L70 5","M69 72 L30 5","M11.5 83 A12.5 12.5 0 1 1 36.5 83 A12.5 12.5 0 1 1 11.5 83 Z","M63.5 83 A12.5 12.5 0 1 1 88.5 83 A12.5 12.5 0 1 1 63.5 83 Z"]],
+["Mancuerna",["M34 50 H66","M22 24 H34 V76 H22 Z","M66 24 H78 V76 H66 Z","M22 37 H10 V63 H22","M78 37 H90 V63 H78"]],
+["Cámara",["M8 28 H30 L38 14 H62 L70 28 H92 V84 H8 Z","M33 55 A17 17 0 1 1 67 55 A17 17 0 1 1 33 55 Z"]],
+["Huella",["M50 50 C66 50 82 70 78 83 C74 95 60 87 50 87 C40 87 26 95 22 83 C18 70 34 50 50 50 Z","M7.5 46 A8.5 11 0 1 1 24.5 46 A8.5 11 0 1 1 7.5 46 Z","M28 24 A9 12 0 1 1 46 24 A9 12 0 1 1 28 24 Z","M54 24 A9 12 0 1 1 72 24 A9 12 0 1 1 54 24 Z","M75.5 46 A8.5 11 0 1 1 92.5 46 A8.5 11 0 1 1 75.5 46 Z"]]];
+const O=['Izquierda','Derecha','Ambos lados','Arriba'],Z=[['Chico',.95],['Mediano',1.3],['Grande',1.75]];
+let L=null,ON=true,im={},spec='';
+const rad=(n,i,d,h)=>`<label${n=='p'?' class="w"':''}><input type="radio" name="${n}" id="${n}${i}" value="${i}"${i==d?' checked':''}>${h}</label>`;
+$('C').innerHTML=C.map((c,i)=>rad('c',i,5,`<i style="background:rgb(${c[1]});box-shadow:0 0 12px rgb(${c[1]})"></i>${c[0]}`)).join('');
+$('B').innerHTML=B.map((b,i)=>rad('b',i,0,b)).join('');
+$('P').innerHTML=P.map((p,i)=>rad('p',i,0,`${p[0]=="foto"?'<canvas id="mf" width="200" height="150"></canvas>':`<img src="${p[0]}.jpg" alt="">`}<span>${p[1]}</span>`)).join('');
+$('I').innerHTML=rad('i',0,0,'Sin icono')+I.map((c,i)=>rad('i',i+1,0,`<svg viewBox="-6 -6 112 112" aria-hidden="true">${c[1].map(d=>`<path d="${d}"/>`).join('')}</svg>${c[0]}`)).join('');
+$('O').innerHTML=O.map((o,i)=>rad('o',i,0,o)).join('');$('Z').innerHTML=Z.map((z,i)=>rad('z',i,1,z[0])).join('');
+$('D').innerHTML=rad('d',0,0,'Igual que el texto')+C.map((c,i)=>rad('d',i+1,0,`<i style="background:rgb(${c[1]});box-shadow:0 0 12px rgb(${c[1]})"></i>${c[0]}`)).join('');
+// cada trazo del icono como puntos, en una caja de 100 x 100
+const ICO=I.map(c=>c[1].map(d=>{const e=document.createElementNS('http://www.w3.org/2000/svg','path');e.setAttribute('d',d);const n=e.getTotalLength(),z=+/z$/i.test(d),m=Math.max(6,Math.round(n/2.5)),p=[];for(let i=0;i<(z?m:m+1);i++){const q=e.getPointAtLength(n*i/m);p.push([q.x,q.y])}return{p,z}}));
+const val=n=>+document.querySelector(`input[name=${n}]:checked`).value;
+// Texto -> trazos de tira, en milésimas de la altura de letra
+function trazos(font,txt,ic){
+  const rows=txt.split('\n').map(r=>r.trim()).filter(Boolean).slice(0,3),out=[],sp=[];let bad=new Set;
+  rows.forEach((r,k)=>{let x=0;const a=[];
+    for(const ch of r.normalize('NFC')){if(/\s/.test(ch)){x+=font.sp||260;continue}
+      const g=font.g[ch];if(!g){bad.add(ch);continue}
+      for(const s of g[1]){const p=[];for(let i=1;i<s.length;i+=2)p.push([s[i]+x,s[i+1]]);a.push({p,z:s[0]})}
+      x+=g[0]}
+    if(!a.length)return;
+    const X=a.flatMap(s=>s.p.map(q=>q[0])),x0=Math.min(...X),x1=Math.max(...X),dx=-(x0+x1)/2,dy=-k*(font.n=="Corrida"?1330:1020);
+    a.forEach(s=>{s.p=s.p.map(q=>[q[0]+dx,q[1]+dy]);out.push(s)});sp.push([x0+dx,x1+dx,dy+190])});
+  const br=[];
+  if(ic){const caja=()=>{const X=out.flatMap(s=>s.p.map(q=>q[0])),Y=out.flatMap(s=>s.p.map(q=>q[1]));return[Math.min(...X),Math.max(...X),Math.min(...Y),Math.max(...Y)]};
+    const s=ic.s*1000,solo=!out.length,[a,b,c,d]=solo?[0,0,0,0]:caja(),P=ICO[ic.n].flatMap(t=>t.p),u=Math.min(...P.map(q=>q[0])),v=Math.max(...P.map(q=>q[0])),t0=Math.min(...P.map(q=>q[1])),t1=Math.max(...P.map(q=>q[1])),w=(v-u)/100*s,h=(t1-t0)/100*s,G=170;
+    const pon=(x,y)=>{for(const t of ICO[ic.n])out.push({p:t.p.map(q=>[x+(q[0]-(u+v)/2)/100*s,y-(q[1]-(t0+t1)/2)/100*s]),z:t.z,i:1});
+      if(!solo){const f=sp.reduce((m,r)=>Math.abs(r[2]-y)<Math.abs(m[2]-y)?r:m);br.push([x,y,Math.max(f[0],Math.min(f[1],x)),f[2]])}};
+    const my=(c+d)/2;if(solo)pon(0,0);else if(ic.o==3)pon((a+b)/2,d+G*.8+h/2);else{if(ic.o!=1)pon(a-G-w/2,my);if(ic.o!=0)pon(b+G+w/2,my)}}
+  if(!out.length)return{out,bad};
+  let a=1e9,b=-1e9,c=1e9,d=-1e9,len=0;
+  for(const s of out)s.p.forEach((q,i)=>{a=Math.min(a,q[0]);b=Math.max(b,q[0]);c=Math.min(c,q[1]);d=Math.max(d,q[1]);const r=s.p[i-1]||(s.z?s.p.at(-1):0);if(r)len+=Math.hypot(q[0]-r[0],q[1]-r[1])});
+  return{out,sp,br,bad,a,b,c,d,len}}
+function ruta(g,T,k,cx,cy,parte){const X=q=>cx+(q[0]-(T.a+T.b)/2)*k,Y=q=>cy-(q[1]-(T.c+T.d)/2)*k;g.beginPath();
+  for(const s of T.out){if(parte!=null&&parte!=(s.i||0))continue;const p=s.p,n=p.length,m=(i,j)=>[(X(p[i])+X(p[j]))/2,(Y(p[i])+Y(p[j]))/2];
+    if(s.z){g.moveTo(...m(n-1,0));for(let i=0;i<n;i++)g.quadraticCurveTo(X(p[i]),Y(p[i]),...m(i,(i+1)%n));g.closePath()}
+    else{g.moveTo(X(p[0]),Y(p[0]));for(let i=1;i<n-1;i++)i<n-2?g.quadraticCurveTo(X(p[i]),Y(p[i]),...m(i,i+1)):g.quadraticCurveTo(X(p[i]),Y(p[i]),X(p[n-1]),Y(p[n-1]));if(n<3)g.lineTo(X(p[n-1]),Y(p[n-1]))}}
+  return{X,Y}}
+const lay=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d');g.lineCap=g.lineJoin='round';return g};
+let O1,O2;
+const Q=4,GW=W/Q,GH=H/Q;
+// distancia (en celdas) al punto marcado más cercano, dos pasadas
+function dist(m){const d=new Float32Array(GW*GH),r=Math.SQRT2;for(let i=0;i<d.length;i++)d[i]=m(i)?0:1e4;
+  const v=(i,x,y,dx,dy,c)=>{x+=dx;y+=dy;if(x>=0&&x<GW&&y>=0&&y<GH)d[i]=Math.min(d[i],d[y*GW+x]+c)};
+  for(let y=0,i=0;y<GH;y++)for(let x=0;x<GW;x++,i++){v(i,x,y,-1,0,1);v(i,x,y,0,-1,1);v(i,x,y,-1,-1,r);v(i,x,y,1,-1,r)}
+  for(let y=GH-1,i=d.length-1;y>=0;y--)for(let x=GW-1;x>=0;x--,i--){v(i,x,y,1,0,1);v(i,x,y,0,1,1);v(i,x,y,1,1,r);v(i,x,y,-1,1,r)}
+  return d}
+let G0,ORILLA,PTS;
+// acrílico en una sola pieza: engorda el texto, cierra huecos y suaviza la orilla
+function contorno(T,k,cx,cy,mar){
+  if(!G0){const c=document.createElement('canvas');c.width=GW;c.height=GH;G0=c.getContext('2d',{willReadFrequently:true})}
+  const g=G0;g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,GW,GH);g.setTransform(1/Q,0,0,1/Q,0,0);g.lineCap=g.lineJoin='round';g.lineWidth=2*Q;g.strokeStyle='#fff';
+  const{X,Y}=ruta(g,T,k,cx,cy);g.stroke();
+  g.beginPath();T.sp.forEach((s,i)=>{const y=Y([0,s[2]]);g.moveTo(X([s[0]]),y);g.lineTo(X([s[1]]),y);if(i){const q=T.sp[i-1],a=Math.max(s[0],q[0]),b=Math.min(s[1],q[1]);for(const x of[a,b]){g.moveTo(X([x]),y);g.lineTo(X([x]),Y([0,q[2]]))}}});for(const r of T.br){g.moveTo(X([r[0]]),Y([0,r[1]]));g.lineTo(X([r[2]]),Y([0,r[3]]))}g.stroke();
+  const px=g.getImageData(0,0,GW,GH).data,C=.055*PM/Q,R=mar/Q,a=dist(i=>px[i*4+3]>110),b=dist(i=>a[i]>R+C);
+  let f=Float32Array.from(b,v=>v-C);
+  for(let n=0;n<5;n++){const o=f.slice();for(let y=1;y<GH-1;y++)for(let x=1;x<GW-1;x++){const i=y*GW+x;f[i]=(o[i]*4+2*(o[i-1]+o[i+1]+o[i-GW]+o[i+GW])+o[i-GW-1]+o[i-GW+1]+o[i+GW-1]+o[i+GW+1])/16}}
+  // sigue la orilla y se queda con la pieza exterior
+  const sig=new Map,E=(p,q)=>{const u=f[p],v=f[q],t=u/(u-v);return[(p%GW+(q%GW-p%GW)*t+.5)*Q,((p/GW|0)+((q/GW|0)-(p/GW|0))*t+.5)*Q]};
+  const id=(p,q)=>p<q?p*2+(q-p==1?0:1):q*2+(p-q==1?0:1),pt=new Map;
+  for(let y=0;y<GH-1;y++)for(let x=0;x<GW-1;x++){const n=y*GW+x,c=[n,n+1,n+GW+1,n+GW],e=[],s=[];
+    for(let i=0;i<4;i++){const p=c[i],q=c[(i+1)%4];if(f[p]>0!=f[q]>0){const h=id(p,q);pt.has(h)||pt.set(h,E(p,q));(f[p]>0?s:e).push(h)}}
+    e.forEach((h,i)=>sig.set(h,s[i]))}
+  const L=[];while(sig.size){let h=sig.keys().next().value;const l=[];while(sig.has(h)){l.push(pt.get(h));const n=sig.get(h);sig.delete(h);h=n}
+    let A=0;l.forEach((p,i)=>{const q=l[(i+1)%l.length];A+=p[0]*q[1]-q[0]*p[1]});L.push([Math.abs(A),l])}
+  L.sort((p,q)=>q[0]-p[0]);const l=L[0]?.[1]||[],r=new Path2D;PTS=l;
+  l.forEach((p,i)=>{const q=l[(i+1)%l.length],m=[(p[0]+q[0])/2,(p[1]+q[1])/2];i?r.quadraticCurveTo(...p,...m):r.moveTo(...m)});r.closePath();return r}
+function base(T,k,cx,cy,rect,mar){let r;
+  if(rect){r=new Path2D;const w=(T.b-T.a)*k+2*mar,h=Math.max((T.d-T.c)*k+2*mar,.15*PM);r.roundRect(cx-w/2,cy-h/2,w,h,18)}else r=contorno(T,k,cx,cy,mar);
+  O1=O1||lay();O2=O2||lay();for(const g of[O1,O2])g.clearRect(0,0,W,H);
+  ORILLA=r;O2.fillStyle=O1.strokeStyle='#fff';O2.fill(r);O1.lineWidth=2.2;O1.stroke(r)}
+function pinta(dest,on=ON){if(!L)return;const fo=P[val('p')][0]=='foto';PM=fo?W/+$('pm').value:PM0;const g=dest||$('c').getContext('2d'),F=L[val('f')],ni=val('i'),ic=ni?{n:ni-1,o:val('o'),s:Z[val('z')][1]}:null,T=trazos(F,$('t').value,ic),pi=im[P[val('p')][0]],c=C[val('c')],ci=val('d')?C[val('d')-1]:c;$('X').hidden=!ni;
+  $('wv').textContent=$('w').value+' cm';g.setTransform(1,0,0,1,0,0);g.globalCompositeOperation='source-over';g.globalAlpha=1;g.shadowColor='transparent';
+  if(pi&&(pi.getContext||pi.complete&&pi.naturalWidth))g.drawImage(pi,0,0,W,H);else{g.fillStyle='#141a16';g.fillRect(0,0,W,H)}
+  if(!T.out.length){$('m').textContent=$('l').textContent='–';aviso('Escribe un texto o elige un icono para ver tu letrero.');spec='';return}
+  const mar=.035;let w=+$('w').value/100,k=(w-2*mar)/(T.b-T.a),h=(T.d-T.c)*k+2*mar,cap=false;
+  if(h>1){k=(1-2*mar)/(T.d-T.c);h=1;w=(T.b-T.a)*k+2*mar;cap=true}
+  if(h<.15&&val('b')==1)h=.15;const S=k*PM,cx=W/2+(fo?OX:0),cy=fo?H*.42+OY:Math.max(h*PM/2+16,H/2-.24*PM),tb=.008*PM,rect=val('b')==1;
+  g.lineCap=g.lineJoin='round';
+  if(on){g.fillStyle=`rgba(4,6,16,${fo?.42:.16})`;g.fillRect(0,0,W,H)}
+  // sombra de la base en el muro
+  base(T,S,cx,cy,rect,mar*PM);
+  g.save();g.globalAlpha=.16;g.shadowColor='#000';g.shadowBlur=16;g.shadowOffsetX=W+9;g.shadowOffsetY=14;g.drawImage(O2.canvas,-W,0);g.restore();
+  // halo en el muro
+  const partes=ci===c?[[null,c[1]]]:[[0,c[1]],[1,ci[1]]];
+  if(on)for(const[q,rgb]of partes){g.save();g.globalCompositeOperation='screen';ruta(g,T,S,cx-3000,cy,q);g.strokeStyle=`rgb(${rgb})`;g.shadowOffsetX=3000;
+    for(const[b,a,l]of FAST?[[36,.8,2]]:[[190,.62,5],[90,.55,3],[36,.55,1.6]]){g.shadowBlur=b;g.shadowColor=`rgba(${rgb},${a})`;g.lineWidth=tb*l;g.stroke()}g.restore()}
+  g.globalAlpha=.055;g.drawImage(O2.canvas,0,0);g.globalAlpha=on?.55:.4;g.drawImage(O1.canvas,0,0);g.globalAlpha=1;
+  EST={T,S,k,cx,cy,rect,partes,w,h,mar};
+  // cuerpo de la tira
+  for(const[q,rgb]of partes){const mx=rgb.split(',').map(Number),tint=(f)=>`rgb(${mx.map(v=>Math.round(v+(255-v)*f))})`,dk=`rgb(${mx.map(v=>Math.round(v*.62))})`;
+  g.save();ruta(g,T,S,cx+2.2,cy+3,q);g.lineWidth=tb*1.08;g.strokeStyle=on?dk:'rgba(60,60,60,.75)';g.stroke();g.restore();
+  ruta(g,T,S,cx,cy,q);g.lineWidth=tb;g.strokeStyle=on?tint(.18):'#cfccc6';g.stroke();
+  ruta(g,T,S,cx,cy,q);g.lineWidth=tb*.60;g.strokeStyle=on?tint(.74):'#efece6';g.stroke();
+  if(on){g.save();g.globalCompositeOperation='screen';ruta(g,T,S,cx-3000,cy,q);g.strokeStyle='#fff';g.shadowOffsetX=3000;g.shadowBlur=12;g.shadowColor=`rgba(${rgb},.8)`;g.lineWidth=tb;g.stroke();g.restore()}}
+  if(rect){const a=((T.b-T.a)*S)/2+mar*PM-15,b=((T.d-T.c)*S)/2+mar*PM-15;for(const i of[-1,1])for(const j of[-1,1]){g.fillStyle='#5d5d5a';g.beginPath();g.arc(cx+i*a,cy+j*b,5.6,0,7);g.fill();g.fillStyle='#a9a9a4';g.beginPath();g.arc(cx+i*a-1,cy+j*b-1.4,3.4,0,7);g.fill()}}
+  const cm=v=>(v*100).toFixed(0),len=T.len*k,n=F.g.n[1].flatMap(s=>s.filter((_,i)=>i&&i%2==0)),xh=(Math.max(...n)-Math.min(...n))*k*100;
+  $('m').textContent=`${cm(w)} × ${cm(h)} cm`;$('l').textContent=len.toFixed(1)+' m';
+  const tx=$('t').value.trim(),hi=ic?ic.s*1000*k*100:99,ak=Math.max(tx?4.5/xh:0,10/hi,(.15-2*mar)/((T.d-T.c)*k)),min=Math.ceil(((T.b-T.a)*k*ak+2*mar)*20)*5
+   ,filas=$('t').value.split('\n').filter(r=>r.trim()).length;
+  EST.min=min;
+  if(T.bad.size)aviso(`No tenemos este signo en neón: ${[...T.bad].join(' ')}`);
+  else if(filas>3)aviso('Solo caben 3 renglones. Quitamos los demás de la vista.');
+  else if(cap)aviso('Llegaste al máximo de 100 cm de alto. Ajustamos el ancho.');
+  else if(tx&&xh<4.5)min<=150?aviso(`Las letras quedan muy chicas para doblar la tira. Este texto necesita unos ${min} cm de ancho.`,min):aviso('Las letras quedan muy chicas para doblar la tira. Acorta el texto o repártelo en más renglones.');
+  else if(hi<10)min<=150?aviso(`El icono queda muy chico para doblar la tira. Necesita unos ${min} cm de ancho, o elige un icono más grande.`,min):aviso('El icono queda muy chico para doblar la tira. Elige uno más grande.');
+  else if(h<.149&&min<=150)aviso(`El mínimo es de 15 cm de alto. Con este texto son unos ${min} cm de ancho.`,min);
+  else aviso('');
+  spec=`Hola, Punto de Diseño. Quiero cotizar este neón:\n${tx?`Texto: ${tx.replace(/\n+/g,' / ')}\nLetra: ${F.n}\nColor: ${c[0]}`:'Solo icono, sin texto'}${ni?`\nIcono: ${I[ni-1][0]}, ${ci[0].toLowerCase()}${tx?`, ${O[ic.o].toLowerCase()}, ${Z[val('z')][0].toLowerCase()}`:''}`:''}\nMedida: ${cm(w)} × ${cm(h)} cm\nBase: acrílico transparente, ${B[val('b')].toLowerCase()}\nTira aproximada: ${len.toFixed(1)} m`;
+  if(WHATSAPP){$('wa').hidden=false;$('wl').href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(spec)}`}
+  $('c').setAttribute('aria-label',`Letrero de neón ${c[0].toLowerCase()} con el texto ${tx}${ni?` e icono de ${I[ni-1][0].toLowerCase()}`:''}`)}
+function aviso(t,min){const a=$('a');a.hidden=!t;a.textContent=t;if(min){const b=document.createElement('button');b.type='button';b.textContent=`Usar ${min} cm`;b.onclick=()=>{$('w').value=min;$('w').dispatchEvent(new Event('input',{bubbles:true}))};a.append(b)}}
+function minis(){if(!L)return;const rgb=C[val('c')][1],tx=($('t').value.trim()||'Tu Negocio').split('\n')[0];
+  L.forEach((F,i)=>{const c=$('mc'+i),g=c.getContext('2d'),T=trazos(F,tx);g.clearRect(0,0,340,110);if(!T.out.length)return;const k=Math.min(300/(T.b-T.a),86/(T.d-T.c));g.lineCap=g.lineJoin='round';ruta(g,T,k,170,55);g.shadowColor=`rgb(${rgb})`;g.shadowBlur=14;g.strokeStyle=`rgb(${rgb})`;g.lineWidth=5;g.stroke();g.shadowBlur=0;g.strokeStyle='rgba(255,255,255,.8)';g.lineWidth=2;g.stroke()})}
+
+// ---- el neón se escribe solo: descubre la versión encendida siguiendo la tira
+const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,lienzos=[];
+function escribe(){if(!L||!EST||D3)return;if(quieto||!ON){pinta();return}
+  if(!lienzos.length){for(let i=0;i<3;i++)lienzos.push(lay());const c=document.createElement('canvas');c.width=W/4;c.height=H/4;lienzos.push(c.getContext('2d'))}
+  const yo=++turno,[A,E,X,M]=lienzos;pinta(A,false);pinta(E,true);const{T,S,cx,cy}=EST,g=$('c').getContext('2d'),mx=(T.a+T.b)/2,my=(T.c+T.d)/2,seg=[];let tot=0;
+  for(const s of T.out){const p=s.z?[...s.p,s.p[0]]:s.p;for(let i=1;i<p.length;i++){const a=p[i-1],b=p[i],n=Math.hypot(b[0]-a[0],b[1]-a[1]);tot+=n;seg.push([(cx+(a[0]-mx)*S)/4,(cy-(a[1]-my)*S)/4,(cx+(b[0]-mx)*S)/4,(cy-(b[1]-my)*S)/4,tot])}}
+  M.clearRect(0,0,W/4,H/4);M.lineCap='round';M.strokeStyle='#fff';M.shadowColor='#fff';M.shadowBlur=10;M.lineWidth=.022*PM/4+5;
+  const dur=Math.min(2600,1100+tot*.16);let t0,i=0;
+  const paso=t=>{if(yo!=turno)return;t0??=t;const f=(t-t0)/dur;g.setTransform(1,0,0,1,0,0);g.globalAlpha=1;g.globalCompositeOperation='source-over';g.shadowColor='transparent';
+    if(f<1){M.beginPath();while(i<seg.length&&seg[i][4]<=tot*f){M.moveTo(seg[i][0],seg[i][1]);M.lineTo(seg[i][2],seg[i][3]);i++}M.stroke();
+      X.globalCompositeOperation='copy';X.drawImage(E.canvas,0,0);X.globalCompositeOperation='destination-in';X.drawImage(M.canvas,0,0,W,H);g.drawImage(A.canvas,0,0);g.drawImage(X.canvas,0,0);requestAnimationFrame(paso)}
+    else{const z=(t-t0-dur)/70|0;g.drawImage([1,0,1,1,0,1][z]===0?A.canvas:E.canvas,0,0);if(z<6)requestAnimationFrame(paso)}};
+  requestAnimationFrame(paso)}
+// ---- aplica un diseño completo y lo enciende
+const pon=(id,v)=>{const e=$(id);if(!e)return;if(e.type=='radio')e.checked=true;else e.value=v;e.dispatchEvent(new Event('input',{bubbles:true}))};
+function aplica(o,ir=true){const d={w:100,...o};if(d.t!=null)pon('t',d.t);for(const n of'fcidozbp')if(d[n]!=null)pon(n+d[n]);pon('w',d.w);if(D3)sal3();
+  if(!ON)$('on').click();pinta();if(EST&&EST.min>d.w&&!EST.T.bad.size)pon('w',Math.min(150,EST.min));
+  if(ir)document.querySelector('main').scrollIntoView({behavior:quieto?'auto':'smooth'});
+  cancelAnimationFrame(q);q=0;minis();setTimeout(escribe,ir?450:0)}
+$('es').onclick=()=>{if(D3)sal3();if(!ON)$('on').click();cancelAnimationFrame(q);q=0;escribe()};
+$('hf').onsubmit=e=>{e.preventDefault();const t=$('ht').value.trim()||$('ht').placeholder,w=t.split(/\s+/);let r=t;
+  if(t.length>14&&w.length>1){let best=99;for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),m=Math.max(a.length,b.length);if(m<best){best=m;r=a+'\n'+b}}}
+  $('ht').blur();aplica({t:r,f:0,c:1,i:0,p:0,b:0})};
+$('sw').onclick=()=>{const no=$('lu').classList.toggle('no');$('sw').textContent=no?'Encender la luz':'Apagar la luz';$('sw').setAttribute('aria-pressed',!no)};
+// ---- ideas por giro: [texto, letra, color, icono, lugar, color del icono, pared]
+const GI=[['Cafetería','cafeterias',[['Primero café',2,1,10,0,0,3],['Un cafecito\ny ya',0,1,0,0,0,3],['Hecho\ncon amor',1,0,1,1,5,3]]],
+['Taquería','taquerias',[['¡Pásele!',0,4,13,0,3,0],['Con todo',4,3,13,1,0,0],['Otra orden',1,4,0,0,0,0]]],
+['Barbería','barberias',[['Bien fresco',1,0,14,0,5,2],['Corte fino',2,1,3,3,3,2],['Hoy sí te ves',3,8,0,0,0,2]]],
+['Uñas y belleza','belleza',[['Hola, guapa',2,5,0,0,0,5],['Uñas de diosa',1,0,6,0,6,5],['Ponte bella',0,5,1,1,0,5]]],
+['Gimnasio','gimnasios',[['Una más',4,9,15,3,0,2],['¡Dale duro!',3,4,4,0,3,2],['Sin excusas',1,8,0,0,0,2]]],
+['Bar','bares',[['Salud',0,3,11,2,0,1],['La última\ny nos vamos',1,5,12,0,8,1],['Noche larga',2,6,5,0,2,1]]],
+['Fiestas y bodas','fiestas',[['Feliz\nCumple',1,0,8,2,6,4],['Nos casamos',2,1,1,3,0,4],['Mis XV',0,5,3,3,3,4]]],
+['Mascotas','mascotas',[['Amor\nde 4 patas',1,1,17,1,0,2],['Buen chico',4,8,17,0,0,2],['Aquí mandan\nellos',3,9,0,0,0,2]]]];
+let gn=0;$('gi').innerHTML=GI.map((x,i)=>`<button type="button" data-i="${i}">${x[0]}</button>`).join('');
+$('fr').innerHTML=[0,1,2].map(i=>`<button type="button" data-i="${i}"><canvas width="640" height="400"></canvas></button>`).join('');
+const plan=x=>({t:x[0],f:x[1],c:x[2],i:x[3],o:x[4],d:x[5],p:x[6],z:1,b:0});
+function frases(){if(!L)return;[...$('gi').children].forEach((b,i)=>b.setAttribute('aria-pressed',i==gn));
+  [...$('fr').children].forEach((b,i)=>{const x=GI[gn][2][i],c=b.firstChild,g=c.getContext('2d'),T=trazos(L[x[1]],x[0],x[3]?{n:x[3]-1,o:x[4],s:1.3}:null),k=Math.min(500/(T.b-T.a),250/(T.d-T.c));
+    b.setAttribute('aria-label',`Ver en la pared: ${x[0].replace('\n',' ')}`);g.setTransform(1,0,0,1,0,0);g.shadowBlur=0;g.clearRect(0,0,640,400);g.lineCap=g.lineJoin='round';
+    for(const[q,ci]of[[0,x[2]],[1,x[5]?x[5]-1:x[2]]]){const r=C[ci][1];ruta(g,T,k,320,200,q);g.strokeStyle=g.shadowColor=`rgb(${r})`;for(const[bl,w]of[[60,9],[22,9]]){g.shadowBlur=bl;g.lineWidth=w;g.stroke()}g.shadowBlur=0;g.strokeStyle='rgba(255,255,255,.82)';g.lineWidth=4.5;g.stroke()}})}
+$('gi').onclick=e=>{const b=e.target.closest('button');if(b){gn=+b.dataset.i;frases()}};
+$('fr').onclick=e=>{const b=e.target.closest('button');if(b)aplica(plan(GI[gn][2][+b.dataset.i]))};
+$('az').onclick=()=>{let o;do{const i=Math.random()*GI.length|0;o=plan(GI[i][2][Math.random()*3|0]);if(o.t!=$('t').value)gn=i}while(o.t==$('t').value);frases();aplica(o)};
+// ---- foto de la pared: se queda en el aparato
+$('p6').closest('label').hidden=true;const verFoto=()=>{const f=P[val('p')][0]=='foto';$('fx').hidden=!f;$('c').classList.toggle('fo',f);$('pv').textContent=(+$('pm').value).toFixed(1)+' m'};
+$('foto').onchange=e=>{const f=e.target.files[0];if(!f)return;const i=new Image,u=URL.createObjectURL(f);
+  i.onload=()=>{const c=document.createElement('canvas');c.width=W;c.height=H;const g=c.getContext('2d'),r=Math.max(W/i.naturalWidth,H/i.naturalHeight),w=i.naturalWidth*r,h=i.naturalHeight*r;g.drawImage(i,(W-w)/2,(H-h)/2,w,h);URL.revokeObjectURL(u);im.foto=c;OX=OY=0;$('mf').getContext('2d').drawImage(c,0,0,200,150);$('p6').closest('label').hidden=false;if(D3)sal3();pon('p6');verFoto();
+    document.querySelector('main').scrollIntoView({behavior:quieto?'auto':'smooth'});cancelAnimationFrame(q);q=0;pinta();setTimeout(escribe,450)};
+  i.onerror=()=>{URL.revokeObjectURL(u);aviso('No pudimos abrir esa foto. Prueba con una JPG o PNG.')};i.src=u;e.target.value=''};
+$('f').addEventListener('input',verFoto);
+{let a=null;const c=$('c'),lim=()=>{OX=Math.max(-W*.48,Math.min(W*.48,OX));OY=Math.max(-H*.4,Math.min(H*.55,OY))};
+ c.onpointerdown=e=>{if(!c.classList.contains('fo'))return;a=[e.clientX,e.clientY,OX,OY,W/c.clientWidth];c.setPointerCapture(e.pointerId)};
+ c.onpointermove=e=>{if(!a)return;OX=a[2]+(e.clientX-a[0])*a[4];OY=a[3]+(e.clientY-a[1])*a[4];lim();FAST=true;turno++;if(!q)q=requestAnimationFrame(()=>{q=0;pinta()})};
+ c.onpointerup=c.onpointercancel=()=>{if(a){a=null;FAST=false;todo()}};
+ c.tabIndex=0;c.onkeydown=e=>{const d={ArrowLeft:[-20,0],ArrowRight:[20,0],ArrowUp:[0,-20],ArrowDown:[0,20]}[e.key];if(d&&c.classList.contains('fo')){e.preventDefault();OX+=d[0];OY+=d[1];lim();todo()}}}
+// ---- vista 3D
+let D3=null,cargando;
+const trae3=()=>cargando??=new Promise((r,x)=>{if(self.THREE)return r();const s=document.createElement('script');s.src='three.min.js';s.onload=r;s.onerror=()=>{cargando=null;x()};document.head.append(s)});
+function sal3(){if(!D3)return;cancelAnimationFrame(D3.raf);D3.ren.dispose();D3.ren.domElement.remove();D3=null;$('v3').hidden=true;$('c').hidden=false;$('b3').textContent='Ver en 3D';$('b3').setAttribute('aria-pressed',false)}
+$('b3').onclick=async()=>{if(D3){sal3();todo();return}const b=$('b3');if(!EST||!$('t').value.trim()&&!val('i'))return;b.textContent='Cargando…';
+  try{await trae3();const T=THREE,ren=new T.WebGLRenderer({antialias:true});turno++;ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.outputEncoding=T.sRGBEncoding;$('c').hidden=true;$('v3').hidden=false;$('v3').append(ren.domElement);
+    D3={ren,cam:new T.PerspectiveCamera(32,4/3,.01,20),a:-.5,e:.12,libre:!quieto,t:0};const v=$('v3');ren.setSize(v.clientWidth,v.clientHeight,false);arma3();b.textContent='Salir de 3D';b.setAttribute('aria-pressed',true);
+    let p=null;v.onpointerdown=e=>{p=[e.clientX,e.clientY,D3.a,D3.e];D3.libre=false;v.setPointerCapture(e.pointerId)};v.onpointermove=e=>{if(p&&D3){D3.a=Math.max(-1.15,Math.min(1.15,p[2]-(e.clientX-p[0])*.006));D3.e=Math.max(-.5,Math.min(.75,p[3]+(e.clientY-p[1])*.005))}};v.onpointerup=v.onpointercancel=()=>p=null;
+    v.tabIndex=0;v.setAttribute('role','img');v.setAttribute('aria-label','Letrero en 3D. Usa las flechas para girarlo.');v.onkeydown=e=>{const d={ArrowLeft:-.1,ArrowRight:.1}[e.key];if(d&&D3){D3.libre=false;D3.a=Math.max(-1.15,Math.min(1.15,D3.a+d))}};
+    const vuelta=()=>{if(!D3)return;if(D3.libre){D3.t+=.012;D3.a=Math.sin(D3.t-.9)*.62}const w=v.clientWidth,h=v.clientHeight,z=ren.getSize(new T.Vector2);if(w&&(z.x!=w||z.y!=h))ren.setSize(w,h,false);
+      const c=D3.cam,r=D3.r;c.position.set(Math.sin(D3.a)*Math.cos(D3.e)*r,Math.sin(D3.e)*r,Math.cos(D3.a)*Math.cos(D3.e)*r);c.lookAt(0,0,.02);ren.render(D3.esc,c);D3.raf=requestAnimationFrame(vuelta)};vuelta()}
+  catch(x){sal3();$('c').hidden=false;$('v3').hidden=true;b.textContent='Ver en 3D';aviso('Este aparato no pudo abrir la vista 3D.')}};
+function arma3(){const T=THREE,{T:tz,S,k,cx,cy,rect,partes,w,h,mar}=EST,esc=new T.Scene,mx=(tz.a+tz.b)/2,my=(tz.c+tz.d)/2;if(!tz.out.length)return;
+  const hx=h=>new T.Color(h).convertSRGBToLinear();esc.background=hx(0x14110f);D3.r=Math.max(w*1.32,h*1.95)+.35;
+  esc.add(new T.AmbientLight(0xffffff,ON?.42:.9));const sol=new T.DirectionalLight(0xfff2dd,ON?.22:.75);sol.position.set(-2,2,3);esc.add(sol);
+  const muro=new T.Mesh(new T.PlaneGeometry(14,10),new T.MeshStandardMaterial({color:hx(0x55504a),roughness:.95}));esc.add(muro);
+  // resplandor sobre el muro
+  if(ON){const tw=w+1.1,th=h+1.1,c=document.createElement('canvas'),e=1024/Math.max(tw,th);c.width=tw*e;c.height=th*e;const g=c.getContext('2d');g.fillStyle='#000';g.fillRect(0,0,c.width,c.height);g.lineCap=g.lineJoin='round';g.globalCompositeOperation='lighter';
+    for(const[q,rgb]of partes){ruta(g,tz,k*e,c.width/2-5000,c.height/2,q);g.strokeStyle='#fff';g.shadowOffsetX=5000;for(const[b,a,l]of[[.26,.6,.03],[.09,.5,.016],[.03,.55,.010]]){g.shadowBlur=b*e;g.shadowColor=`rgba(${rgb},${a})`;g.lineWidth=l*e;g.stroke()}}
+    const tx=new T.CanvasTexture(c);tx.encoding=T.sRGBEncoding;for(const[z,o]of[[.002,.85],[.046,.38]]){const m=new T.Mesh(new T.PlaneGeometry(tw,th),new T.MeshBasicMaterial({map:tx,transparent:true,opacity:o,blending:T.AdditiveBlending,depthWrite:false}));m.position.z=z;m.renderOrder=z>.01?3:1;esc.add(m)}}
+  // acrílico
+  const pts=rect?(()=>{const W2=w/2,H2=h/2,r=.02,o=[];for(const[sx,sy,a]of[[1,1,0],[-1,1,1],[-1,-1,2],[1,-1,3]])for(let i=0;i<=8;i++){const t=(a+i/8)*Math.PI/2;o.push(new T.Vector2(sx*(W2-r)+r*Math.cos(t),sy*(H2-r)+r*Math.sin(t)))}return o})():PTS.map(p=>new T.Vector2((p[0]-cx)/PM,-(p[1]-cy)/PM));
+  const geo=new T.ExtrudeGeometry(new T.Shape(pts),{depth:.005,bevelEnabled:false}),ac=new T.Mesh(geo,new T.MeshPhysicalMaterial({color:0xffffff,transparent:true,opacity:.10,roughness:.06,clearcoat:1,depthWrite:false}));ac.position.z=.030;ac.renderOrder=2;esc.add(ac);
+  for(const z of[.030,.035]){const l=new T.LineLoop(new T.BufferGeometry().setFromPoints(pts.map(p=>new T.Vector3(p.x,p.y,z))),new T.LineBasicMaterial({color:0xffffff,transparent:true,opacity:z>.03?.75:.35}));l.renderOrder=2;esc.add(l)}
+  const met=new T.MeshStandardMaterial({color:hx(0xc9ccd4),metalness:.2,roughness:.35});for(const a of[35,145,215,325]){const d=[Math.cos(a*Math.PI/180),Math.sin(a*Math.PI/180)],p=pts.reduce((m,q)=>q.x*d[0]+q.y*d[1]>m.x*d[0]+m.y*d[1]?q:m),n=1-.016/p.length();for(const[r,l,z]of[[.006,.030,.015],[.009,.006,.038]]){const c=new T.Mesh(new T.CylinderGeometry(r,r,l,24),met);c.rotation.x=Math.PI/2;c.position.set(p.x*n,p.y*n,z);esc.add(c)}}
+  // tira
+  for(const s of tz.out){const rgb=(partes.length>1?partes[s.i||0]:partes[0])[1].split(',').map(v=>v/255),ps=s.p.map(p=>new T.Vector3((p[0]-mx)*k,(p[1]-my)*k,0));if(ps.length<2)continue;
+    const cv=new T.CatmullRomCurve3(ps,!!s.z,'centripetal'),n=Math.min(260,Math.max(8,Math.round(cv.getLength()/.005))),f=ON?.70:.0,col=new T.Color(...rgb.map(v=>v+(1-v)*f)).convertSRGBToLinear();
+    const g=new T.TubeGeometry(cv,n,.0042,10,!!s.z),m=new T.Mesh(g,ON?new T.MeshBasicMaterial({color:col}):new T.MeshStandardMaterial({color:hx(0xe2dfd8),roughness:.5}));m.scale.z=1.5;m.position.z=.0412;esc.add(m);
+    if(ON){const d=new T.Mesh(g,new T.MeshBasicMaterial({color:new T.Color(...rgb).convertSRGBToLinear()}));d.scale.z=1.1;d.position.z=.0385;esc.add(d)}}
+  D3.esc=esc}
+// ---- imagen para compartir y enlace del diseño
+const dentro=!!self.claude||/claude/.test(location.hostname),datos=()=>({t:$('t').value,w:+$('w').value,...Object.fromEntries([...'fcidozbp'].map(n=>[n,val(n)]))});
+const enlace=()=>location.origin+location.pathname+'#d='+btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(datos())))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+function abre(){const h=location.hash;if(h.startsWith('#d='))try{const d=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(h.slice(3).replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0))));if(d.p==6)d.p=0;d.t=String(d.t).slice(0,60);setTimeout(()=>aplica(d),300)}catch{}
+  const i=GI.findIndex(x=>'#'+x[1]==h);if(i>=0){gn=i;setTimeout(()=>$('ideas').scrollIntoView(),200)}}
+addEventListener('hashchange',abre);
+$('cp').onclick=async()=>{if(!spec)return;await document.fonts.ready;if(D3)sal3();cancelAnimationFrame(q);q=0;turno++;pinta();const c=document.createElement('canvas');c.width=1080;c.height=1350;const g=c.getContext('2d');g.drawImage($('c'),70,0,1260,980,0,0,1080,840);g.fillStyle='#1b1816';g.fillRect(0,840,1080,510);g.fillStyle='#faf7f1';g.font='800 72px Figtree';g.fillText('Así se vería',72,960);g.fillText('mi letrero de neón',72,1040);g.font='500 38px Figtree';g.fillStyle='#d0c9bf';g.fillText(`${$('m').textContent}. Diseña el tuyo gratis.`,72,1112);
+  g.save();g.translate(72,1176);g.scale(110/248,110/248);g.fillStyle='#faf7f1';g.fill(new Path2D(document.querySelector('.lg path').getAttribute('d')),'evenodd');g.restore();
+  const u=c.toDataURL('image/jpeg',.9);$('di').src=u;const f=await new Promise(r=>c.toBlob(b=>r(new File([b],'mi-neon.jpg',{type:'image/jpeg'})),'image/jpeg',.9)),sh=!dentro&&navigator.canShare?.({files:[f]});
+  $('ds').hidden=!sh;$('ds').onclick=()=>navigator.share({files:[f],text:'Mira cómo se vería mi letrero de neón: '+enlace()}).catch(()=>{});$('dd').hidden=$('dl').hidden=dentro;$('dd').href=u;$('dl').onclick=async()=>{try{await navigator.clipboard.writeText(enlace());$('dl').textContent='Enlace copiado'}catch{$('dm').textContent=enlace()}};
+  $('dl').textContent='Copiar enlace';$('dm').textContent=dentro?'Mantén presionada la imagen (o clic derecho) para guardarla y mandarla.':'Mándala por WhatsApp o súbela a tus historias.';$('dg').showModal()};
+// ---- el mismo nombre en cada producto
+const parte=t=>{const w=t.split(/\s+/);let r=t,m=99;if(t.length>9)for(let i=1;i<w.length;i++){const a=w.slice(0,i).join(' '),b=w.slice(i).join(' '),n=Math.max(a.length,b.length);if(n<m){m=n;r=a+'\n'+b}}return r};
+const nombra=()=>{const t=$('pt').value.trim()||'Tu Negocio',t2=parte(t);document.querySelectorAll('.nm').forEach(e=>{e.textContent=t2;e.style.fontSize='100px';const p=e.parentElement,z=Math.min(p.clientWidth*.84/e.offsetWidth,p.clientHeight*.7/e.offsetHeight)*100;e.style.fontSize=Math.max(9,Math.min(78,z))+'px'});
+  document.querySelectorAll('[data-p]').forEach(e=>e.href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(`Hola, Punto de Diseño. Quiero cotizar: ${e.dataset.p}. Nombre o texto: ${t}`)}`);
+  if(!L)return;const g=$('pn').getContext('2d'),T=trazos(L[1],t2),r=C[1][1];g.setTransform(1,0,0,1,0,0);g.shadowBlur=0;g.clearRect(0,0,640,400);if(!T.out.length)return;const k=Math.min(540/(T.b-T.a),290/(T.d-T.c));g.lineCap=g.lineJoin='round';ruta(g,T,k,320,200);g.strokeStyle=g.shadowColor=`rgb(${r})`;for(const b of[70,26]){g.shadowBlur=b;g.lineWidth=9;g.stroke()}g.shadowBlur=0;g.strokeStyle='#ffffffd9';g.lineWidth=4.5;g.stroke()};
+$('pt').addEventListener('input',nombra);addEventListener('resize',nombra);document.fonts.ready.then(nombra);
+$('hf').addEventListener('submit',()=>{$('pt').value=($('ht').value.trim()||$('ht').placeholder).slice(0,22);nombra()});
+$('dc').onclick=()=>$('dg').close();
+let q=0;const todo=()=>{if(!q){turno++;q=requestAnimationFrame(()=>{q=0;pinta();minis();if(D3)arma3()})}};
+$('F').innerHTML=['Corrida','Fiesta','Elegante','A mano','Redonda','Firma'].map((n,i)=>rad('f',i,0,`<canvas id="mc${i}" width="340" height="110"></canvas>${n}`)).join('');
+$('f').addEventListener('input',todo);$('f').addEventListener('change',todo);$('f').addEventListener('submit',e=>e.preventDefault());
+$('on').onclick=()=>{ON=!ON;$('on').textContent=ON?'Apagar':'Encender';$('on').setAttribute('aria-pressed',ON);todo()};
+$('k').onclick=async()=>{const b=$('k');if(!spec)return;try{await navigator.clipboard.writeText(spec);b.textContent='Pedido copiado'}catch{b.textContent='No se pudo copiar';aviso(spec)}setTimeout(()=>b.textContent='Copiar mi pedido',2200)};
+P.forEach(p=>{if(p[0]=='foto')return;const i=new Image;i.onload=todo;i.src=p[0]+'.jpg';im[p[0]]=i});
+fetch('letras.json').then(r=>r.json()).then(d=>{L=d;abre();todo();frases();nombra()}).catch(()=>aviso('No se pudieron cargar las letras. Recarga la página.'));
+if(WHATSAPP){$('ct').hidden=false;$('ct').href='https://wa.me/'+WHATSAPP}
+}</script>
+</body></html>
