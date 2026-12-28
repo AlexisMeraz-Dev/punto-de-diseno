@@ -66,4 +66,5 @@ R("abre();todo();frases()}","abre();todo();frases();nombra()}")
 for a,b_ in {'#16296f':'#1b1816','#0b1539':'#0d0c0b','#0a1230':'#0a0908','#14235c':'#1b1816','#fff6e6':'#faf7f1','#bcc5e6':'#c4beb5','#ff6a3d':'#ffc56b','#3a4d96':'#5a534b','#fff1d8':'#f5f3ef','#141d47':'#161412','#6d82d6':'#8a8278','#7f94e6':'#8a8278','#8f9ccb':'#a39c92','#060b20':'#060505','#1b3189':'#332d28','#0d1a50':'#141210','#030716':'#000000','#5167bd':'#4a453f','#240a02':'#1a1206','#4a5380':'#5c564e','#c9d2f3':'#d0c9bf','0x0c1a52':'0x14110f','0x223f9e':'0x55504a'}.items():
     s=s.replace(a,b_)
 print('azules restantes',set(re.findall(r'#[0-3][0-9a-f][0-9a-f]{2}[5-9a-f][0-9a-f]\b',s)))
+s=s.replace('</style>','@media(max-width:389px){header .in{padding-inline:16px}header .lo svg{width:calc(100vw - 122px);height:auto}}\n</style>',1)
 open('pd/sitio/index.html','w').write(s)
