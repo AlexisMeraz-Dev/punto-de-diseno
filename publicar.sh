@@ -1,6 +1,7 @@
 #!/bin/sh
-# Arma "dist", la carpeta que publica Cloudflare Pages, con la dirección correcta para la vista previa de WhatsApp.
-# La dirección sale de SITIO_URL (dominio propio) o de CF_PAGES_URL, que Cloudflare pone sola.
+# Arma "dist", la carpeta que publica Cloudflare (Workers o Pages), con la dirección correcta para la vista previa de WhatsApp.
+# La dirección sale de SITIO_URL (dominio propio) o de CF_PAGES_URL, que solo pone Pages.
+# Si no hay ninguna, publica con la dirección que ya trae index.html.
 set -eu
 cd "$(dirname "$0")"
 URL="${SITIO_URL:-}"
@@ -12,12 +13,17 @@ if [ -z "$URL" ]; then
   fi
 fi
 URL="${URL%/}"
+ACTUAL="https://alexismeraz-dev.github.io/punto-de-diseno"
+if [ -z "$URL" ]; then
+  URL="$ACTUAL"
+  echo "Aviso: sin SITIO_URL, la imagen de WhatsApp se queda en $URL"
+fi
 case "$URL" in
   https://*) ;;
-  *) echo "Falta la dirección del sitio: define SITIO_URL, ej. https://midominio.com" >&2; exit 1 ;;
+  *) echo "SITIO_URL debe empezar con https://" >&2; exit 1 ;;
 esac
 rm -rf dist; mkdir dist
 cp *.jpg *.ttf *.js letras.json _headers dist/
-sed "s#https://alexismeraz-dev\.github\.io/punto-de-diseno#$URL#g" index.html > dist/index.html
+sed "s#$ACTUAL#$URL#g" index.html > dist/index.html
 grep -q "content=\"$URL/compartir.jpg\"" dist/index.html || { echo "No se pudo poner la dirección en og:image" >&2; exit 1; }
 echo "Listo: dist/ para $URL"
